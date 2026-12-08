@@ -49,7 +49,7 @@
 /* Color de acento por curso: cada bloque de curso declara data-curso. */
 [data-curso="excel"]   { --curso: var(--excel);   --curso-tint: var(--excel-tint);   --curso-grad: linear-gradient(120deg, var(--excel-dark) 0%, var(--excel) 45%, var(--excel-light) 100%); }
 [data-curso="sql"]     { --curso: var(--sql);     --curso-tint: var(--sql-tint);     --curso-grad: linear-gradient(120deg, var(--sql-dark) 0%, var(--sql) 45%, var(--sql-light) 100%); }
-[data-curso="python"]  { --curso: var(--python);  --curso-tint: var(--python-tint);  --curso-grad: linear-gradient(120deg, var(--python) 0%, var(--python-blue) 55%, var(--python-yellow) 100%); }
+[data-curso="python"]  { --curso: var(--python);  --curso-tint: var(--python-tint);  --curso-grad: linear-gradient(120deg, var(--python) 0%, var(--python-blue) 42%, #f5c518 62%, var(--python-yellow) 100%); }
 [data-curso="powerbi"] { --curso: var(--powerbi); --curso-tint: var(--powerbi-tint); --curso-grad: linear-gradient(120deg, var(--powerbi-dark) 0%, var(--powerbi-mid) 55%, var(--powerbi-yellow) 100%); }
 
 /* ---------------- Base ---------------- */
@@ -151,7 +151,9 @@ b, strong { font-weight: 600; }
 .curso { padding: 0 32px; border-left: 1px solid var(--hairline); display: flex; flex-direction: column; }
 .curso:first-child { padding-left: 0; border-left: 0; }
 .curso:last-child { padding-right: 0; }
-.curso .palabra-herramienta { font-size: 40px; }
+.curso .encabezado-curso { display: flex; align-items: center; gap: 14px; }
+.logo-herramienta { width: 38px; height: 38px; flex: 0 0 auto; }
+.curso .palabra-herramienta { font-size: 32px; white-space: nowrap; }
 .curso .desc { margin-top: 16px; font-size: 15.5px; color: var(--ink-body); }
 .ruta { list-style: none; padding: 0; margin: 28px 0 0; display: grid; gap: 18px; }
 .ruta li { padding-top: 12px; border-top: 3px solid var(--brand-200); }
