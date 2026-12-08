@@ -4,8 +4,8 @@
 // academia pensada mobile-first (se instalará como PWA en el celular —
 // manifest.webmanifest abajo, service worker + push quedan pendientes como
 // siguiente fase, ver ESTADO.md). Misma identidad visual que el sitio
-// público (tokens de color/tipografía copiados de querify-web/assets/css/
-// styles.css) para que se sienta parte de la misma marca.
+// público anterior (tokens copiados de la antigua styles.css, retirada en el
+// rediseño de marca de dic 2026; el panel aún no usa la paleta nueva).
 const express = require('express');
 const bcrypt = require('bcryptjs');
 const crypto = require('crypto');

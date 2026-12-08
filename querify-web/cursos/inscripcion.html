@@ -3,191 +3,192 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Aparta tu lugar — Querify Analytics</title>
-<meta name="description" content="Elige tu curso y tu fecha de inicio, y paga tu curso completo con un pago único de $2,290 MXN (o en 4 pagos de $625). Cupo limitado a 10 alumnos por grupo.">
+<title>Aparta tu lugar — Querify Analytics Academy</title>
+<meta name="description" content="Elige tu curso y tu fecha de inicio, y paga tu curso completo con un pago único de $2,290 MXN (o en 4 pagos de $625). Cupo de máximo 10 personas por grupo.">
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="icon" type="image/png" href="../assets/img/querify-logo.png">
-<link rel="stylesheet" href="../assets/css/styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="../assets/img/marca/isotipo_color.svg">
+<link rel="icon" type="image/png" href="../assets/img/marca/isotipo_color_600px.png">
+<link rel="stylesheet" href="../assets/css/marca.css">
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "4857261c966a4a6fae52a9c93bc4251f"}'></script><!-- End Cloudflare Web Analytics -->
 </head>
 <body>
-<header class="site-header">
-  <div class="container bar">
-    <a class="brand" href="../index.html" aria-label="Querify Analytics — inicio"><img class="logo" src="../assets/img/querify-logo-completo.png" width="164" height="49" alt="Querify Analytics Academy"></a>
+
+<header class="cabecera">
+  <div class="contenedor">
+    <a class="marca" href="../index.html" aria-label="Querify Analytics Academy — inicio">
+      <img src="../assets/img/marca/logo-horizontal_color.svg" width="157" height="46" alt="Querify Analytics Academy">
+    </a>
     <nav class="nav" id="primary-nav" aria-label="Navegación principal">
       <a href="../index.html#cursos">Cursos</a>
-      <a href="../index.html#metodo">Cómo funciona</a>
+      <a href="../index.html#como-funciona">Cómo funciona</a>
+      <a href="../index.html#precio">Precio</a>
     </nav>
-    <div class="nav-cta">
-      <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="primary-nav">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
-      </button>
-    </div>
+    <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="primary-nav">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
   </div>
 </header>
 
 <main>
-  <section class="course-hero">
-    <div class="container ch-in">
-      <nav class="crumbs" aria-label="Ruta de navegación">
-        <a href="../index.html">Inicio</a> <span>/</span> <span>Apartar mi lugar</span>
-      </nav>
-      <span class="badge-live"><span class="pulse"></span>Cupo limitado a 10 alumnos por grupo</span>
+  <section class="portada-corta">
+    <div class="contenedor">
+      <nav class="migas" aria-label="Ruta de navegación"><a href="../index.html">Inicio</a><span>/</span>Apartar mi lugar</nav>
+      <p class="eyebrow">Cupo de máximo 10 personas por grupo</p>
       <h1>Aparta tu lugar</h1>
-      <p class="lede">Elige tu curso y tu fecha de inicio, y paga tu curso completo con un pago único de $2,290 MXN — ahorras $210. Si lo prefieres, también puedes pagarlo en 4 pagos de $625 MXN. Con tarjeta o transferencia bancaria, pago seguro con Stripe.</p>
+      <p class="lead">Elige tu curso, tu fecha de inicio y cómo quieres pagar. Con tarjeta o transferencia bancaria, pago seguro con Stripe.</p>
     </div>
   </section>
 
-  <section class="course-body">
-    <div class="container course-cols">
-      <div>
-        <!-- Planes desde 2027: 4 pagos o pago único (ver planes.js en el backend). -->
-        <div id="planes-nuevos">
-          <div class="temario-head">
-            <span class="eyebrow">Planes de pago</span>
-            <h2>Elige cómo pagar tu curso</h2>
-            <p>Curso de 8 semanas en vivo. Págalo en una sola exhibición con descuento, o en 4 partes.</p>
-          </div>
+  <div class="contenedor inscripcion">
 
-          <h3 style="margin:0 0 10px;font-size:17px">Pago único de $2,290 <span class="tag-ahorro" style="margin-left:6px">Recomendado · ahorras $210</span></h3>
-          <div class="plan-pagos">
-            <div class="pago-row"><span class="pago-num">1</span><div><b>Al inscribirte</b><p>Pagas tu curso completo de una vez y ya no hay más pagos</p></div><span class="pago-monto">$2,290</span></div>
-          </div>
+    <!-- Detalle de los planes -->
+    <div class="planes">
+      <!-- Planes desde 2027: pago único o 4 pagos (ver planes.js en el backend). -->
+      <div id="planes-nuevos">
+        <p class="eyebrow">Planes de pago</p>
+        <h2>Elige cómo pagar tu curso</h2>
+        <div class="acento"></div>
+        <p class="lead" style="margin-top: 20px">Curso de 8 semanas en vivo. Págalo en una sola exhibición con descuento, o en 4 partes.</p>
 
-          <h3 style="margin:24px 0 10px;font-size:17px">4 pagos de $625 <span style="font-weight:400;color:var(--muted)">· $2,500 MXN en total</span></h3>
-          <div class="plan-pagos">
-            <div class="pago-row"><span class="pago-num">1</span><div><b>Al apartar tu lugar</b><p>Asegura tu cupo en el grupo</p></div><span class="pago-monto">$625</span></div>
-            <div class="pago-row"><span class="pago-num">2</span><div><b>Segundo pago</b><p>Semana 2 desde el inicio del curso</p></div><span class="pago-monto">$625</span></div>
-            <div class="pago-row"><span class="pago-num">3</span><div><b>Tercer pago</b><p>Semana 4 desde el inicio del curso</p></div><span class="pago-monto">$625</span></div>
-            <div class="pago-row"><span class="pago-num">4</span><div><b>Cuarto pago</b><p>Semana 6 desde el inicio del curso</p></div><span class="pago-monto">$625</span></div>
-          </div>
+        <h3 class="plan-titulo">Pago único de $2,290 <span class="tag">Recomendado · ahorras $210</span></h3>
+        <ol class="pagos">
+          <li><span class="n">01</span><span><b>Al inscribirte</b><small>Pagas tu curso completo y ya no hay más pagos</small></span><span class="monto">$2,290</span></li>
+        </ol>
 
-          <div class="cert" style="margin-top:20px">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M9 14l-1.5 7L12 18l4.5 3L15 14"/></svg>
-            <div><b>¿Cómo se cobran los pagos 2 a 4?</b><p>Si eliges 4 pagos, te llega una liga de pago de Stripe por correo cerca de cada fecha. Pagas en un clic con tarjeta, o por transferencia a tu CLABE personal: en cuanto llega, el pago se registra solo.</p></div>
-          </div>
-        </div>
+        <h3 class="plan-titulo">4 pagos de $625 <span class="suave">· $2,500 MXN en total</span></h3>
+        <ol class="pagos">
+          <li><span class="n">01</span><span><b>Al apartar tu lugar</b><small>Asegura tu cupo en el grupo</small></span><span class="monto">$625</span></li>
+          <li><span class="n">02</span><span><b>Segundo pago</b><small>Semana 2 desde el inicio del curso</small></span><span class="monto">$625</span></li>
+          <li><span class="n">03</span><span><b>Tercer pago</b><small>Semana 4 desde el inicio del curso</small></span><span class="monto">$625</span></li>
+          <li><span class="n">04</span><span><b>Cuarto pago</b><small>Semana 6 desde el inicio del curso</small></span><span class="monto">$625</span></li>
+        </ol>
 
-        <!-- Grupos de 2026 (solo por la liga de inscripción de un grupo ya iniciado). -->
-        <div id="plan-anterior" hidden>
-          <div class="temario-head">
-            <span class="eyebrow">Plan de pagos</span>
-            <h2>$2,500 MXN en 5 pagos de $500</h2>
-            <p>El primer pago aparta tu lugar. Los siguientes 4 se cobran cada 2 semanas a partir del inicio del curso — te llega una liga de pago segura por correo unos días antes de cada vencimiento.</p>
-          </div>
-          <div class="plan-pagos">
-            <div class="pago-row"><span class="pago-num">1</span><div><b>Al apartar tu lugar</b><p>Semana 0 — asegura tu cupo en el grupo</p></div><span class="pago-monto">$500</span></div>
-            <div class="pago-row"><span class="pago-num">2</span><div><b>Segundo pago</b><p>Semana 2 desde el inicio del curso</p></div><span class="pago-monto">$500</span></div>
-            <div class="pago-row"><span class="pago-num">3</span><div><b>Tercer pago</b><p>Semana 4 desde el inicio del curso</p></div><span class="pago-monto">$500</span></div>
-            <div class="pago-row"><span class="pago-num">4</span><div><b>Cuarto pago</b><p>Semana 6 desde el inicio del curso</p></div><span class="pago-monto">$500</span></div>
-            <div class="pago-row"><span class="pago-num">5</span><div><b>Quinto pago</b><p>Semana 8 desde el inicio del curso</p></div><span class="pago-monto">$500</span></div>
-          </div>
+        <div class="cobro">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>
+          <div><b>¿Cómo se cobran los pagos 2 a 4?</b><p>Si eliges 4 pagos, te llega por correo una liga de pago de Stripe cerca de cada fecha. Pagas en un clic con tarjeta, o por transferencia a tu CLABE personal: en cuanto llega, el pago se registra solo.</p></div>
         </div>
       </div>
 
-      <aside class="side">
-        <div class="side-card">
-          <h5 class="mono-label">Curso</h5>
-          <select class="select" id="insc-curso">
-            <option value="Excel">Excel</option>
-            <option value="SQL Server">SQL Server</option>
-            <option value="Power BI">Power BI</option>
-            <option value="Python">Python</option>
-          </select>
-        </div>
-
-        <div class="side-card">
-          <h5 class="mono-label">Fecha de inicio</h5>
-          <div id="insc-cohortes" class="cohortes-list"><p class="sub" style="margin:0">Cargando fechas disponibles…</p></div>
-          <p class="err-msg" data-error="cohorte" style="margin-top:10px"></p>
-        </div>
-
-        <div class="side-card" id="insc-plan-card">
-          <h5 class="mono-label">Forma de pago</h5>
-          <div class="cohortes-list" id="insc-plan">
-            <label class="cohorte-opt">
-              <input type="radio" name="plan" value="unico" checked>
-              <span class="co-main"><b>Pago único de $2,290</b><span>Pagas todo hoy y ahorras $210</span></span>
-              <span class="co-cupo">Recomendado</span>
-            </label>
-            <label class="cohorte-opt">
-              <input type="radio" name="plan" value="cuatro">
-              <span class="co-main"><b>4 pagos de $625</b><span>Hoy pagas $625 y apartas tu lugar</span></span>
-            </label>
-          </div>
-        </div>
-
-        <div class="side-card form-card" style="box-shadow:none">
-          <h3>Tus datos</h3>
-          <p class="sub">Para confirmar tu inscripción y, si pagas en partes, avisarte de los siguientes pagos.</p>
-          <form id="inscripcion-form" novalidate>
-            <div class="hp" aria-hidden="true">
-              <label for="i-empresa">No llenar este campo</label>
-              <input type="text" id="i-empresa" name="empresa" tabindex="-1" autocomplete="off">
-            </div>
-            <div class="field" data-field="nombre">
-              <label for="i-nombre">Nombre <span class="req">*</span></label>
-              <input class="input" type="text" id="i-nombre" placeholder="Tu nombre" autocomplete="name" required>
-              <p class="err-msg"></p>
-            </div>
-            <div class="field" data-field="whatsapp">
-              <label for="i-whatsapp">WhatsApp <span class="req">*</span></label>
-              <div class="phone-row">
-                <select class="select" id="i-cc" aria-label="Código de país">
-                  <option value="+52" selected>🇲🇽 +52</option><option value="+1">🇺🇸 +1</option>
-                  <option value="+34">🇪🇸 +34</option><option value="+54">🇦🇷 +54</option>
-                  <option value="+57">🇨🇴 +57</option><option value="+56">🇨🇱 +56</option>
-                  <option value="+51">🇵🇪 +51</option><option value="+593">🇪🇨 +593</option>
-                  <option value="+502">🇬🇹 +502</option><option value="+503">🇸🇻 +503</option>
-                </select>
-                <input class="input" type="tel" inputmode="numeric" id="i-whatsapp" placeholder="10 dígitos" autocomplete="tel-national" required>
-              </div>
-              <p class="err-msg"></p>
-            </div>
-            <div class="field" data-field="correo">
-              <label for="i-correo">Correo <span class="req">*</span></label>
-              <input class="input" type="email" id="i-correo" placeholder="tucorreo@ejemplo.com" autocomplete="email" required>
-              <p class="err-msg"></p>
-            </div>
-            <p class="err-msg" data-error="general" style="margin:-6px 0 14px"></p>
-            <button class="btn btn-primary btn-lg btn-block" type="submit">Continuar al pago</button>
-            <p class="form-note">Pago procesado de forma segura por Stripe, con tarjeta o transferencia. Tu lugar se aparta al confirmarse el pago.</p>
-          </form>
-        </div>
-      </aside>
+      <!-- Grupos de 2026 (solo por la liga de inscripción de un grupo ya iniciado). -->
+      <div id="plan-anterior" hidden>
+        <p class="eyebrow">Plan de pagos</p>
+        <h2>$2,500 MXN en 5 pagos de $500</h2>
+        <div class="acento"></div>
+        <p class="lead" style="margin-top: 20px">El primer pago aparta tu lugar. Los siguientes 4 se cobran cada 2 semanas a partir del inicio del curso; te llega una liga de pago por correo unos días antes de cada fecha.</p>
+        <ol class="pagos" style="margin-top: 32px">
+          <li><span class="n">01</span><span><b>Al apartar tu lugar</b><small>Asegura tu cupo en el grupo</small></span><span class="monto">$500</span></li>
+          <li><span class="n">02</span><span><b>Segundo pago</b><small>Semana 2 desde el inicio del curso</small></span><span class="monto">$500</span></li>
+          <li><span class="n">03</span><span><b>Tercer pago</b><small>Semana 4 desde el inicio del curso</small></span><span class="monto">$500</span></li>
+          <li><span class="n">04</span><span><b>Cuarto pago</b><small>Semana 6 desde el inicio del curso</small></span><span class="monto">$500</span></li>
+          <li><span class="n">05</span><span><b>Quinto pago</b><small>Semana 8 desde el inicio del curso</small></span><span class="monto">$500</span></li>
+        </ol>
+      </div>
     </div>
-  </section>
+
+    <!-- Formulario: el único bloque con fondo de la página -->
+    <div class="panel">
+      <div class="paso">
+        <p class="paso-titulo"><span>01</span> Curso</p>
+        <select class="select" id="insc-curso" aria-label="Curso">
+          <option value="Excel">Excel</option>
+          <option value="SQL Server">SQL Server</option>
+          <option value="Power BI">Power BI</option>
+          <option value="Python">Python</option>
+        </select>
+      </div>
+
+      <div class="paso">
+        <p class="paso-titulo"><span>02</span> Fecha de inicio</p>
+        <div id="insc-cohortes" class="cohortes-list"><p class="sub">Cargando fechas disponibles…</p></div>
+        <p class="err-msg" data-error="cohorte" style="margin-top:10px"></p>
+      </div>
+
+      <div class="paso" id="insc-plan-card">
+        <p class="paso-titulo"><span>03</span> Forma de pago</p>
+        <div class="cohortes-list" id="insc-plan">
+          <label class="cohorte-opt">
+            <input type="radio" name="plan" value="unico" checked>
+            <span class="co-main"><b>Pago único de $2,290</b><span>Pagas todo hoy y ahorras $210</span></span>
+            <span class="co-cupo">Recomendado</span>
+          </label>
+          <label class="cohorte-opt">
+            <input type="radio" name="plan" value="cuatro">
+            <span class="co-main"><b>4 pagos de $625</b><span>Hoy pagas $625 y apartas tu lugar</span></span>
+          </label>
+        </div>
+      </div>
+
+      <div class="paso">
+        <p class="paso-titulo"><span>04</span> Tus datos</p>
+        <form id="inscripcion-form" novalidate>
+          <div class="hp" aria-hidden="true">
+            <label for="i-empresa">No llenar este campo</label>
+            <input type="text" id="i-empresa" name="empresa" tabindex="-1" autocomplete="off">
+          </div>
+          <div class="field" data-field="nombre">
+            <label for="i-nombre">Nombre completo <span class="req">*</span></label>
+            <input class="input" type="text" id="i-nombre" placeholder="Tu nombre" autocomplete="name" required>
+            <p class="err-msg"></p>
+          </div>
+          <div class="field" data-field="whatsapp">
+            <label for="i-whatsapp">WhatsApp <span class="req">*</span></label>
+            <div class="phone-row">
+              <select class="select" id="i-cc" aria-label="Código de país">
+                <option value="+52" selected>MX +52</option><option value="+1">US +1</option>
+                <option value="+34">ES +34</option><option value="+54">AR +54</option>
+                <option value="+57">CO +57</option><option value="+56">CL +56</option>
+                <option value="+51">PE +51</option><option value="+593">EC +593</option>
+                <option value="+502">GT +502</option><option value="+503">SV +503</option>
+              </select>
+              <input class="input" type="tel" inputmode="numeric" id="i-whatsapp" placeholder="10 dígitos" autocomplete="tel-national" required>
+            </div>
+            <p class="err-msg"></p>
+          </div>
+          <div class="field" data-field="correo">
+            <label for="i-correo">Correo <span class="req">*</span></label>
+            <input class="input" type="email" id="i-correo" placeholder="tucorreo@ejemplo.com" autocomplete="email" required>
+            <p class="err-msg"></p>
+          </div>
+          <p class="err-msg" data-error="general" style="margin:-6px 0 14px"></p>
+          <button class="btn btn-primario btn-grande btn-bloque" type="submit">Continuar al pago</button>
+          <p class="form-note">Pago seguro con Stripe, con tarjeta o transferencia. Tu lugar se aparta al confirmarse el pago.</p>
+        </form>
+      </div>
+    </div>
+
+  </div>
 </main>
 
-<footer class="site-footer">
-  <div class="container">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <a class="brand" href="../index.html" aria-label="Querify Analytics — inicio"><img class="logo" src="../assets/img/querify-logo-completo.png" width="164" height="49" alt="Querify Analytics Academy"></a>
-        <p>Academia de análisis de datos. Cursos en vivo de Excel, SQL Server, Power BI y Python, de cero a experto.</p>
-        <div class="socials">
-          <a href="https://instagram.com/querify_analytics" target="_blank" rel="noopener" aria-label="Instagram">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c2.7 0 3 0 4.1.1 1 0 1.7.2 2.3.5.6.2 1.1.5 1.6 1s.8 1 1 1.6c.3.6.4 1.3.5 2.3.1 1.1.1 1.4.1 4.1s0 3-.1 4.1c0 1-.2 1.7-.5 2.3-.2.6-.5 1.1-1 1.6s-1 .8-1.6 1c-.6.3-1.3.4-2.3.5-1.1.1-1.4.1-4.1.1s-3 0-4.1-.1c-1 0-1.7-.2-2.3-.5-.6-.2-1.1-.5-1.6-1s-.8-1-1-1.6c-.3-.6-.4-1.3-.5-2.3C2 15 2 14.7 2 12s0-3 .1-4.1c0-1 .2-1.7.5-2.3.2-.6.5-1.1 1-1.6s1-.8 1.6-1c.6-.3 1.3-.4 2.3-.5C9 2 9.3 2 12 2zm0 5a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.4 5.6a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg>
-          </a>
-        </div>
+<footer class="pie">
+  <div class="contenedor">
+    <div class="rejilla">
+      <div>
+        <a class="marca" href="../index.html" aria-label="Querify Analytics Academy — inicio"><img src="../assets/img/marca/logo-horizontal_color.svg" width="157" height="46" alt="Querify Analytics Academy"></a>
+        <p class="lema">Expertos en herramientas para el análisis de datos y la gestión industrial.</p>
       </div>
-      <div class="footer-col">
-        <h5>Cursos</h5>
-        <a href="excel.html">Excel</a><a href="sql-server.html">SQL Server</a>
-        <a href="power-bi.html">Power BI</a><a href="python.html">Python</a>
+      <div>
+        <h4>Cursos</h4>
+        <ul>
+          <li><a href="excel.html">Excel</a></li>
+          <li><a href="sql-server.html">SQL Server</a></li>
+          <li><a href="power-bi.html">Power BI</a></li>
+          <li><a href="python.html">Python</a></li>
+        </ul>
       </div>
-      <div class="footer-col">
-        <h5>Contacto</h5>
-        <a href="https://instagram.com/querify_analytics" target="_blank" rel="noopener">@querify_analytics</a>
-        <a href="https://wa.me/528443472957" target="_blank" rel="noopener">WhatsApp: 844 347 2957</a>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="https://instagram.com/querify_analytics" target="_blank" rel="noopener">@querify_analytics</a></li>
+          <li><a href="https://wa.me/528443472957" target="_blank" rel="noopener">WhatsApp</a></li>
+        </ul>
       </div>
     </div>
-    <div class="footer-bottom">
-      <span class="mono">© <span data-year>2026</span> Querify Analytics</span>
-      <span class="mono">Hecho en México · análisis de datos</span>
+    <div class="base">
+      <span>© <span data-year>2026</span> Querify Analytics Academy</span>
+      <span>Clases en vivo por Microsoft Teams</span>
     </div>
   </div>
 </footer>

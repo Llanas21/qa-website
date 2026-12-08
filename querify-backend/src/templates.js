@@ -19,7 +19,8 @@ const SITIO = 'https://querifyanalytics.com';
 // correo se abre fuera del sitio, así que el archivo debe estar publicado.
 const LOGO = `${SITIO}/assets/img/querify-logo-correo.png`;
 
-// Mismos tokens de color que :root en querify-web/assets/css/styles.css —
+// Tokens de color del sitio anterior (la antigua styles.css, retirada en el
+// rediseño de marca de dic 2026; los correos aún no usan la paleta nueva) —
 // para que el correo se vea como una extensión del sitio, no como una
 // plantilla genérica de newsletter. Si la paleta del sitio cambia, cambiar
 // aquí también (son los mismos valores, copiados a mano porque el email no
