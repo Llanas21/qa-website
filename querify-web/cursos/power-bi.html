@@ -64,180 +64,36 @@
   <!-- Ruta de aprendizaje -->
   <section class="seccion" id="temario">
     <div class="contenedor">
-      <p class="eyebrow">Ruta de aprendizaje</p>
+      <p class="eyebrow">Temario</p>
       <h2 class="titulo">Tres niveles, de cero a experto</h2>
       <div class="acento"></div>
       <div class="ruta-niveles">
-        <a href="#nivel-1"><span class="barra"></span><span class="nivel">NIVEL 1</span><span class="nombre">Esenciales de BI</span><span class="desc">Power Query, modelado y dashboards</span></a>
-        <a href="#nivel-2"><span class="barra"></span><span class="nivel">NIVEL 2</span><span class="nombre">Análisis de datos con BI</span><span class="desc">DAX, inteligencia de tiempo y navegación</span></a>
-        <a href="#nivel-3"><span class="barra"></span><span class="nivel">NIVEL 3</span><span class="nombre">Business intelligence</span><span class="desc">Power BI Service, seguridad y gobierno</span></a>
+        <div>
+          <span class="barra"></span>
+          <span class="nivel">NIVEL 1</span>
+          <h3>Esenciales de BI</h3>
+          <p class="desc">Power Query, modelado y dashboards</p>
+          <ol class="lista-modulos"><li><span>01</span>Introducción a Power BI</li><li><span>02</span>Conexión a fuentes de datos</li><li><span>03</span>Power Query I</li><li><span>04</span>Power Query II</li><li><span>05</span>Modelado de datos</li><li><span>06</span>Diseño de dashboards</li><li class="proyecto-nivel"><span>07</span><div>Proyecto integrador<small>PROYECTO 1 DE 3</small></div></li></ol>
+        </div>
+        <div>
+          <span class="barra"></span>
+          <span class="nivel">NIVEL 2</span>
+          <h3>Análisis de datos con BI</h3>
+          <p class="desc">DAX, inteligencia de tiempo y navegación</p>
+          <ol class="lista-modulos"><li><span>01</span>Introducción a DAX</li><li><span>02</span>Funciones DAX esenciales</li><li><span>03</span>Contexto y funciones de filtro</li><li><span>04</span>Inteligencia de tiempo</li><li><span>05</span>DAX intermedio y optimización</li><li><span>06</span>Navegación y experiencia de usuario</li><li class="proyecto-nivel"><span>07</span><div>Proyecto integrador<small>PROYECTO 2 DE 3</small></div></li></ol>
+        </div>
+        <div>
+          <span class="barra"></span>
+          <span class="nivel">NIVEL 3</span>
+          <h3>Business intelligence</h3>
+          <p class="desc">Power BI Service, seguridad y gobierno</p>
+          <ol class="lista-modulos"><li><span>01</span>Optimización del modelo</li><li><span>02</span>Power BI Service</li><li><span>03</span>Actualización y automatización</li><li><span>04</span>Integración y gobierno de datos</li><li class="proyecto-nivel"><span>05</span><div>Proyecto integrador<small>PROYECTO 3 DE 3</small></div></li></ol>
+        </div>
       </div>
+      <p class="temario-nota">Cada nivel cierra con un proyecto integrador en el que aplicas todo lo que aprendiste.</p>
     </div>
   </section>
 
-  <section class="seccion nivel" id="nivel-1">
-    <div class="contenedor">
-      <div class="titulo-nivel">
-        <p class="eyebrow">Nivel 1</p>
-        <div class="linea"><span class="numero">01</span><h2>Esenciales de BI</h2></div>
-        <div class="acento"></div>
-      </div>
-
-      <div class="nivel-intro">
-        <div class="objetivo">
-          <p class="etiqueta">Objetivo</p>
-          <p>Conocer el entorno de Power BI, conectar y transformar datos, construir modelos básicos y desarrollar dashboards interactivos con buenas prácticas de diseño.</p>
-        </div>
-        <div class="perfiles">
-          <div><p class="etiqueta">Perfil de ingreso</p><ul class="lista-marcas"><li>Conocimientos básicos de informática</li><li>Manejo básico de Microsoft Excel</li><li>Organización de información en tablas</li><li>No requiere experiencia previa en Power BI</li></ul></div>
-          <div><p class="etiqueta">Perfil de egreso</p><ul class="lista-marcas"><li>Conectar datos desde diferentes fuentes</li><li>Transformar y limpiar información con Power Query</li><li>Crear modelos de datos básicos</li><li>Diseñar dashboards interactivos con indicadores operativos</li></ul></div>
-        </div>
-      </div>
-
-      <h3 class="titulo-bloque">Temario</h3>
-      <div class="modulos">
-          <div class="modulo">
-            <h4><span>01</span>Introducción a Power BI</h4>
-            <ul class="temas"><li>¿Qué es business intelligence?</li><li>Ecosistema Power BI (Desktop, Service y Mobile)</li><li>Flujo de trabajo en Power BI</li><li>Interfaz y vistas principales</li><li>Tipos de archivo (PBIX y PBIT)</li></ul>
-          </div>
-          <div class="modulo">
-            <h4><span>02</span>Conexión a fuentes de datos</h4>
-            <ul class="temas"><li>Excel</li><li>CSV y TXT</li><li>Web</li><li>SQL Server</li><li>Import vs. DirectQuery</li><li>Actualización de datos</li></ul>
-          </div>
-          <div class="modulo">
-            <h4><span>03</span>Power Query I</h4>
-            <ul class="temas"><li>Editor de Power Query</li><li>Tipos de datos</li><li>Filtrar y ordenar</li><li>Renombrar columnas</li><li>Reemplazar valores</li><li>Eliminar filas y columnas</li></ul>
-          </div>
-          <div class="modulo">
-            <h4><span>04</span>Power Query II</h4>
-            <ul class="temas"><li>Columnas personalizadas</li><li>Columnas condicionales</li><li>Agrupación de datos</li><li>Combinar consultas (Merge / JOIN)</li><li>Anexar consultas (Append / UNION)</li><li>Consultas referenciadas</li></ul>
-          </div>
-          <div class="modulo">
-            <h4><span>05</span>Modelado de datos</h4>
-            <ul class="temas"><li>Tablas de hechos y dimensiones</li><li>Relaciones</li><li>Cardinalidad</li><li>Dirección de filtros</li><li>Modelo estrella</li><li>Tablas calendario</li></ul>
-          </div>
-          <div class="modulo">
-            <h4><span>06</span>Diseño de dashboards</h4>
-            <ul class="temas"><li>Temas corporativos</li><li>Diseño de páginas</li><li>UX básica</li><li>Medidas implícitas</li><li>KPIs básicos</li><li>Buenas prácticas de visualización</li></ul>
-          </div>
-      </div>
-
-      <div class="proyecto">
-        <div class="cabeza"><h3>Proyecto integrador</h3><p class="etiqueta">PROYECTO 1 DE 3</p></div>
-        <ul class="entregables"><li>Importación de datos</li><li>Limpieza mediante Power Query</li><li>Modelo relacional básico</li><li>Dashboard interactivo</li><li>Indicadores operativos</li><li>Presentación del proyecto</li></ul>
-      </div>
-
-      <h3 class="titulo-bloque">Al terminar este nivel podrás</h3>
-      <div class="acento"></div>
-      <ul class="logros"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Importar y transformar información proveniente de Excel, SQL Server, archivos CSV y otras fuentes.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Construir modelos relacionales aplicando buenas prácticas de business intelligence.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Diseñar dashboards interactivos con visualizaciones profesionales e indicadores básicos.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Desarrollar reportes dinámicos listos para su análisis y presentación.</span></li></ul>
-    </div>
-  </section>
-  <section class="seccion nivel" id="nivel-2">
-    <div class="contenedor">
-      <div class="titulo-nivel">
-        <p class="eyebrow">Nivel 2</p>
-        <div class="linea"><span class="numero">02</span><h2>Análisis de datos con BI</h2></div>
-        <div class="acento"></div>
-      </div>
-
-      <div class="nivel-intro">
-        <div class="objetivo">
-          <p class="etiqueta">Objetivo</p>
-          <p>Desarrollar modelos analíticos utilizando DAX, inteligencia de tiempo, navegación avanzada y optimización para dashboards ejecutivos.</p>
-        </div>
-        <div class="perfiles">
-          <div><p class="etiqueta">Perfil de ingreso</p><ul class="lista-marcas"><li>Manejo del entorno de Power BI Desktop</li><li>Conexión y transformación de datos con Power Query</li><li>Dominio de visualizaciones e interacción</li></ul></div>
-          <div><p class="etiqueta">Perfil de egreso</p><ul class="lista-marcas"><li>Crear modelos analíticos mediante DAX</li><li>Construir indicadores empresariales avanzados</li><li>Implementar inteligencia de tiempo</li><li>Desarrollar dashboards para la toma de decisiones</li></ul></div>
-        </div>
-      </div>
-
-      <h3 class="titulo-bloque">Temario</h3>
-      <div class="modulos">
-          <div class="modulo">
-            <h4><span>01</span>Introducción a DAX</h4>
-            <ul class="temas"><li>¿Qué es DAX?</li><li>Medidas</li><li>Columnas calculadas</li><li>Tablas calculadas</li><li>Contexto de fila</li><li>Contexto de filtro</li></ul>
-          </div>
-          <div class="modulo">
-            <h4><span>02</span>Funciones DAX esenciales</h4>
-            <ul class="temas"><li>SUM</li><li>AVERAGE</li><li>COUNTROWS</li><li>DISTINCTCOUNT</li><li>DIVIDE</li><li>IF</li></ul>
-          </div>
-          <div class="modulo">
-            <h4><span>03</span>Contexto y funciones de filtro</h4>
-            <ul class="temas"><li>CALCULATE</li><li>FILTER</li><li>ALL</li><li>ALLEXCEPT</li><li>SELECTEDVALUE</li><li>HASONEVALUE</li></ul>
-          </div>
-          <div class="modulo">
-            <h4><span>04</span>Inteligencia de tiempo</h4>
-            <ul class="temas"><li>CALENDAR</li><li>CALENDARAUTO</li><li>TOTALYTD</li><li>TOTALMTD</li><li>SAMEPERIODLASTYEAR</li><li>Comparativos entre periodos</li></ul>
-          </div>
-          <div class="modulo">
-            <h4><span>05</span>DAX intermedio y optimización</h4>
-            <ul class="temas"><li>SUMX</li><li>AVERAGEX</li><li>TOPN</li><li>RANKX</li><li>Variables reutilizables</li><li>Optimización de medidas</li></ul>
-          </div>
-          <div class="modulo">
-            <h4><span>06</span>Navegación y experiencia de usuario</h4>
-            <ul class="temas"><li>Botones</li><li>Drill down</li><li>Drill through</li><li>Tooltips personalizados</li><li>Navegación entre páginas</li><li>Parámetros y campos dinámicos</li></ul>
-          </div>
-      </div>
-
-      <div class="proyecto">
-        <div class="cabeza"><h3>Proyecto integrador</h3><p class="etiqueta">PROYECTO 2 DE 3</p></div>
-        <ul class="entregables"><li>Modelo estrella completo</li><li>Medidas DAX</li><li>Inteligencia de tiempo</li><li>KPIs ejecutivos</li><li>Navegación avanzada</li><li>Storytelling para la toma de decisiones</li></ul>
-      </div>
-
-      <h3 class="titulo-bloque">Al terminar este nivel podrás</h3>
-      <div class="acento"></div>
-      <ul class="logros"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Crear medidas, columnas y tablas calculadas utilizando DAX.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Implementar indicadores avanzados con inteligencia de tiempo y análisis comparativos.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Construir dashboards ejecutivos con navegación profesional e interacción avanzada.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Optimizar modelos analíticos para mejorar el rendimiento de los reportes.</span></li></ul>
-    </div>
-  </section>
-  <section class="seccion nivel" id="nivel-3">
-    <div class="contenedor">
-      <div class="titulo-nivel">
-        <p class="eyebrow">Nivel 3</p>
-        <div class="linea"><span class="numero">03</span><h2>Business intelligence</h2></div>
-        <div class="acento"></div>
-      </div>
-
-      <div class="nivel-intro">
-        <div class="objetivo">
-          <p class="etiqueta">Objetivo</p>
-          <p>Implementar soluciones empresariales mediante la publicación, seguridad, administración y optimización de reportes para entornos corporativos.</p>
-        </div>
-        <div class="perfiles">
-          <div><p class="etiqueta">Perfil de ingreso</p><ul class="lista-marcas"><li>Dominio de Power Query y modelado relacional</li><li>Manejo de medidas DAX e inteligencia de tiempo</li><li>Desarrollo de dashboards ejecutivos</li><li>Optimización básica de modelos</li></ul></div>
-          <div><p class="etiqueta">Perfil de egreso</p><ul class="lista-marcas"><li>Publicar soluciones empresariales en Power BI Service</li><li>Implementar seguridad a nivel de fila (RLS)</li><li>Administrar y compartir reportes corporativos</li><li>Desplegar soluciones profesionales listas para producción</li></ul></div>
-        </div>
-      </div>
-
-      <h3 class="titulo-bloque">Temario</h3>
-      <div class="modulos">
-          <div class="modulo">
-            <h4><span>01</span>Optimización del modelo</h4>
-            <ul class="temas"><li>Columnas vs. medidas</li><li>Reducción del tamaño del modelo</li><li>Relaciones eficientes</li><li>Optimización de consultas</li><li>Buenas prácticas de rendimiento</li></ul>
-          </div>
-          <div class="modulo">
-            <h4><span>02</span>Power BI Service</h4>
-            <ul class="temas"><li>Publicación de reportes</li><li>Áreas de trabajo (workspaces)</li><li>Dashboards</li><li>Aplicaciones</li><li>Colaboración</li><li>Administración básica</li></ul>
-          </div>
-          <div class="modulo">
-            <h4><span>03</span>Actualización y automatización</h4>
-            <ul class="temas"><li>Puerta de enlace (gateway)</li><li>Actualización programada</li><li>Credenciales</li><li>Conexiones seguras</li><li>Power Automate (demostración)</li><li>Buenas prácticas</li></ul>
-          </div>
-          <div class="modulo">
-            <h4><span>04</span>Integración y gobierno de datos</h4>
-            <ul class="temas"><li>Exportación a Excel</li><li>Analizar en Excel</li><li>SQL Server y consultas nativas</li><li>Licencias Pro vs. Premium</li><li>Vista de linaje (lineage view)</li><li>Documentación del modelo</li></ul>
-          </div>
-      </div>
-
-      <div class="proyecto">
-        <div class="cabeza"><h3>Proyecto integrador</h3><p class="etiqueta">PROYECTO 3 DE 3</p></div>
-        <ul class="entregables"><li>Modelo estrella optimizado</li><li>Medidas DAX avanzadas</li><li>Seguridad mediante RLS</li><li>Publicación en Power BI Service</li><li>Dashboard ejecutivo profesional</li><li>Presentación final del proyecto</li></ul>
-      </div>
-
-      <h3 class="titulo-bloque">Al terminar este nivel podrás</h3>
-      <div class="acento"></div>
-      <ul class="logros"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Publicar, administrar y distribuir dashboards utilizando Power BI Service.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Implementar seguridad por roles para proteger la información de los usuarios.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Integrar Power BI con SQL Server y Excel en escenarios empresariales.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Desarrollar soluciones completas de business intelligence con estándares y mejores prácticas de la industria.</span></li></ul>
-    </div>
-  </section>
 
   <!-- Horarios -->
   <section class="seccion" id="horarios">
@@ -273,20 +129,22 @@
       <p class="eyebrow">Inversión</p>
       <h2 class="titulo">Un precio claro desde el primer mensaje</h2>
       <div class="acento"></div>
-      <div class="precio-curso">
-        <div>
+      <div class="precio">
+        <div class="principal">
           <p class="etiqueta">Pago único · recomendado</p>
           <p class="monto">$2,290<small>MXN</small></p>
-          <p>Pagas tu curso completo al inscribirte y ahorras $210. Ya no hay más pagos.</p>
-          <div class="acciones"><a class="btn btn-primario btn-grande" href="inscripcion.html?curso=Power%20BI">Apartar mi lugar</a></div>
+          <p class="nota">Pagas tu curso completo al inscribirte y ahorras $210. Ya no hay más pagos.</p>
+          <div class="acciones">
+            <a class="btn btn-primario btn-grande" href="inscripcion.html?curso=Power%20BI">Apartar mi lugar <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
         </div>
-        <div>
+        <div class="alterno">
           <p class="etiqueta">O en partes</p>
           <h3>4 pagos de $625 MXN</h3>
           <p>$2,500 en total. El primero aparta tu lugar y los otros tres se pagan cada 2 semanas a partir del inicio del curso. Te avisamos por correo antes de cada fecha.</p>
         </div>
+        <p class="medios">Tarjeta o transferencia bancaria (SPEI) · Pago seguro con Stripe</p>
       </div>
-      <p class="medios-pago">Tarjeta o transferencia bancaria (SPEI) · Pago seguro con Stripe</p>
     </div>
   </section>
 

@@ -64,184 +64,36 @@
   <!-- Ruta de aprendizaje -->
   <section class="seccion" id="temario">
     <div class="contenedor">
-      <p class="eyebrow">Ruta de aprendizaje</p>
+      <p class="eyebrow">Temario</p>
       <h2 class="titulo">Tres niveles, de cero a experto</h2>
       <div class="acento"></div>
       <div class="ruta-niveles">
-        <a href="#nivel-1"><span class="barra"></span><span class="nivel">NIVEL 1</span><span class="nombre">Fundamentos y bases de SQL</span><span class="desc">Bases de datos, tablas y consultas básicas</span></a>
-        <a href="#nivel-2"><span class="barra"></span><span class="nivel">NIVEL 2</span><span class="nombre">Manipulación y consultas avanzadas</span><span class="desc">JOINs, funciones, agregaciones y subconsultas</span></a>
-        <a href="#nivel-3"><span class="barra"></span><span class="nivel">NIVEL 3</span><span class="nombre">SQL profesional</span><span class="desc">Vistas, transacciones e índices</span></a>
+        <div>
+          <span class="barra"></span>
+          <span class="nivel">NIVEL 1</span>
+          <h3>Fundamentos y bases de SQL</h3>
+          <p class="desc">Bases de datos, tablas y consultas básicas</p>
+          <ol class="lista-modulos"><li><span>01</span>Introducción a SQL y SQL Server</li><li><span>02</span>Instalación del entorno</li><li><span>03</span>Conexiones y bases de datos</li><li><span>04</span>Tipos de datos en SQL Server</li><li><span>05</span>Crear y manipular tablas</li><li><span>06</span>Consultas básicas</li><li><span>07</span>Filtros y búsquedas</li><li><span>08</span>Modificar datos</li><li class="proyecto-nivel"><span>09</span><div>Proyecto integrador<small>PROYECTO 1 DE 3</small></div></li></ol>
+        </div>
+        <div>
+          <span class="barra"></span>
+          <span class="nivel">NIVEL 2</span>
+          <h3>Manipulación y consultas avanzadas</h3>
+          <p class="desc">JOINs, funciones, agregaciones y subconsultas</p>
+          <ol class="lista-modulos"><li><span>01</span>Trabajar con múltiples tablas</li><li><span>02</span>Funciones integradas</li><li><span>03</span>Agregaciones y agrupación</li><li><span>04</span>Subconsultas</li><li><span>05</span>Operadores avanzados</li><li class="proyecto-nivel"><span>06</span><div>Proyecto integrador<small>PROYECTO 2 DE 3</small></div></li></ol>
+        </div>
+        <div>
+          <span class="barra"></span>
+          <span class="nivel">NIVEL 3</span>
+          <h3>SQL profesional</h3>
+          <p class="desc">Vistas, transacciones e índices</p>
+          <ol class="lista-modulos"><li><span>01</span>Vistas</li><li><span>02</span>Funciones definidas por el usuario</li><li><span>03</span>Transacciones y concurrencia</li><li><span>04</span>Índices y optimización</li><li class="proyecto-nivel"><span>05</span><div>Proyecto integrador<small>PROYECTO 3 DE 3</small></div></li></ol>
+        </div>
       </div>
+      <p class="temario-nota">Cada nivel cierra con un proyecto integrador en el que aplicas todo lo que aprendiste.</p>
     </div>
   </section>
 
-  <section class="seccion nivel" id="nivel-1">
-    <div class="contenedor">
-      <div class="titulo-nivel">
-        <p class="eyebrow">Nivel 1</p>
-        <div class="linea"><span class="numero">01</span><h2>Fundamentos y bases de SQL</h2></div>
-        <div class="acento"></div>
-      </div>
-
-      <div class="nivel-intro">
-        <div class="objetivo">
-          <p class="etiqueta">Objetivo</p>
-          <p>Comprender los principios fundamentales de SQL y de las bases de datos relacionales, instalar y configurar el entorno de trabajo, y desarrollar la capacidad de realizar consultas básicas y filtrar información en una sola tabla.</p>
-        </div>
-        <div class="perfiles">
-          <div><p class="etiqueta">Perfil de ingreso</p><ul class="lista-marcas"><li>No requiere experiencia previa en SQL</li><li>Conocimientos básicos de computación</li><li>Manejo de la computadora y navegación entre archivos</li></ul></div>
-          <div><p class="etiqueta">Perfil de egreso</p><ul class="lista-marcas"><li>Gestionar conexiones en SQL Server</li><li>Realizar consultas básicas</li><li>Filtrar datos con operadores lógicos y de búsqueda</li></ul></div>
-        </div>
-      </div>
-
-      <h3 class="titulo-bloque">Temario</h3>
-      <div class="modulos">
-          <div class="modulo">
-            <h4><span>01</span>Introducción a SQL y SQL Server</h4>
-            <ul class="temas"><li>¿Qué es SQL?</li><li>¿Qué es T-SQL?</li><li>¿Qué es SQL Server?</li><li>Ediciones (Developer, Express, Enterprise)</li></ul>
-          </div>
-          <div class="modulo">
-            <h4><span>02</span>Instalación del entorno</h4>
-            <ul class="temas"><li>Requisitos del sistema</li><li>Instalación de SQL Server</li><li>Configuración de la instancia</li><li>Instalación de SSMS</li><li>Primer inicio y conexión</li></ul>
-          </div>
-          <div class="modulo">
-            <h4><span>03</span>Conexiones y bases de datos</h4>
-            <ul class="temas"><li>¿Qué es una instancia?</li><li>Autenticación de Windows vs. SQL Server</li><li>Crear una conexión en SSMS</li><li>Bases de datos del sistema (master, model, msdb, tempdb)</li><li>Crear una base de datos (CREATE DATABASE)</li></ul>
-          </div>
-          <div class="modulo">
-            <h4><span>04</span>Tipos de datos en SQL Server</h4>
-            <ul class="temas"><li>Numéricos (INT, BIGINT, DECIMAL)</li><li>Texto (VARCHAR, NVARCHAR, CHAR)</li><li>BIT</li><li>DATE y DATETIME2</li><li>UNIQUEIDENTIFIER</li><li>VARBINARY</li></ul>
-          </div>
-          <div class="modulo">
-            <h4><span>05</span>Crear y manipular tablas</h4>
-            <ul class="temas"><li>CREATE TABLE</li><li>Clave primaria</li><li>Restricciones básicas</li><li>ALTER TABLE</li><li>DROP TABLE</li></ul>
-          </div>
-          <div class="modulo">
-            <h4><span>06</span>Consultas básicas</h4>
-            <ul class="temas"><li>SELECT</li><li>FROM</li><li>WHERE</li><li>Operadores lógicos</li><li>ORDER BY</li><li>TOP (equivalente a LIMIT)</li></ul>
-          </div>
-          <div class="modulo">
-            <h4><span>07</span>Filtros y búsquedas</h4>
-            <ul class="temas"><li>IN</li><li>BETWEEN</li><li>LIKE</li><li>IS NULL</li><li>DISTINCT</li></ul>
-          </div>
-          <div class="modulo">
-            <h4><span>08</span>Modificar datos</h4>
-            <ul class="temas"><li>INSERT</li><li>UPDATE</li><li>DELETE</li><li>TRUNCATE</li></ul>
-          </div>
-      </div>
-
-      <div class="proyecto">
-        <div class="cabeza"><h3>Proyecto integrador</h3><p class="etiqueta">PROYECTO 1 DE 3</p></div>
-        <ul class="entregables"><li>Crear la base de datos</li><li>Crear las tablas</li><li>Insertar datos de prueba</li><li>Realizar consultas</li></ul>
-      </div>
-
-      <h3 class="titulo-bloque">Al terminar este nivel podrás</h3>
-      <div class="acento"></div>
-      <ul class="logros"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Crear bases de datos y tablas desde cero.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Insertar, actualizar y eliminar información.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Realizar consultas básicas con filtros y ordenamientos.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Buscar información de forma eficiente con cláusulas y operadores como WHERE, LIKE, IN y TOP.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Comprender la estructura básica de una base de datos relacional.</span></li></ul>
-    </div>
-  </section>
-  <section class="seccion nivel" id="nivel-2">
-    <div class="contenedor">
-      <div class="titulo-nivel">
-        <p class="eyebrow">Nivel 2</p>
-        <div class="linea"><span class="numero">02</span><h2>Manipulación y consultas avanzadas</h2></div>
-        <div class="acento"></div>
-      </div>
-
-      <div class="nivel-intro">
-        <div class="objetivo">
-          <p class="etiqueta">Objetivo</p>
-          <p>Desarrollar habilidades intermedias de manipulación, análisis y combinación de datos mediante consultas avanzadas, funciones, subconsultas y operaciones entre múltiples tablas.</p>
-        </div>
-        <div class="perfiles">
-          <div><p class="etiqueta">Perfil de ingreso</p><ul class="lista-marcas"><li>Comprender consultas básicas</li><li>Entender los tipos de datos y la estructura de las tablas</li><li>Saber ejecutar consultas en SQL Server</li></ul></div>
-          <div><p class="etiqueta">Perfil de egreso</p><ul class="lista-marcas"><li>Crear consultas complejas con subconsultas y operadores avanzados</li><li>Relacionar múltiples tablas con distintos tipos de JOIN</li><li>Aplicar lógica condicional</li></ul></div>
-        </div>
-      </div>
-
-      <h3 class="titulo-bloque">Temario</h3>
-      <div class="modulos">
-          <div class="modulo">
-            <h4><span>01</span>Trabajar con múltiples tablas</h4>
-            <ul class="temas"><li>INNER JOIN</li><li>LEFT JOIN</li><li>RIGHT JOIN</li><li>FULL JOIN</li><li>Alias</li></ul>
-          </div>
-          <div class="modulo">
-            <h4><span>02</span>Funciones integradas</h4>
-            <ul class="temas"><li>Funciones numéricas</li><li>Funciones de texto</li><li>Funciones de fecha</li><li>ISNULL</li><li>COALESCE</li><li>CAST</li></ul>
-          </div>
-          <div class="modulo">
-            <h4><span>03</span>Agregaciones y agrupación</h4>
-            <ul class="temas"><li>COUNT, SUM, AVG, MIN y MAX</li><li>GROUP BY</li><li>HAVING</li><li>ROLLUP</li><li>GROUPING SETS</li></ul>
-          </div>
-          <div class="modulo">
-            <h4><span>04</span>Subconsultas</h4>
-            <ul class="temas"><li>Subconsultas simples</li><li>Subconsultas en SELECT</li><li>Subconsultas en FROM</li><li>Subconsultas correlacionadas</li></ul>
-          </div>
-          <div class="modulo">
-            <h4><span>05</span>Operadores avanzados</h4>
-            <ul class="temas"><li>EXISTS</li><li>IN vs. EXISTS</li><li>ANY</li><li>ALL</li></ul>
-          </div>
-      </div>
-
-      <div class="proyecto">
-        <div class="cabeza"><h3>Proyecto integrador</h3><p class="etiqueta">PROYECTO 2 DE 3</p></div>
-        <ul class="entregables"><li>Implementar claves foráneas</li><li>Insertar datos relacionados</li><li>Resolver consultas con JOIN, GROUP BY y CASE</li></ul>
-      </div>
-
-      <h3 class="titulo-bloque">Al terminar este nivel podrás</h3>
-      <div class="acento"></div>
-      <ul class="logros"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Relacionar múltiples tablas utilizando distintos tipos de JOIN.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Crear consultas complejas con subconsultas y operadores avanzados.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Analizar datos usando funciones, agregaciones y GROUP BY.</span></li></ul>
-    </div>
-  </section>
-  <section class="seccion nivel" id="nivel-3">
-    <div class="contenedor">
-      <div class="titulo-nivel">
-        <p class="eyebrow">Nivel 3</p>
-        <div class="linea"><span class="numero">03</span><h2>SQL profesional</h2></div>
-        <div class="acento"></div>
-      </div>
-
-      <div class="nivel-intro">
-        <div class="objetivo">
-          <p class="etiqueta">Objetivo</p>
-          <p>Formar al estudiante en el diseño, la optimización, la automatización y el aseguramiento de bases de datos, integrando buenas prácticas profesionales de modelado, rendimiento y seguridad.</p>
-        </div>
-        <div class="perfiles">
-          <div><p class="etiqueta">Perfil de ingreso</p><ul class="lista-marcas"><li>Manejar consultas intermedias y JOINs</li><li>Comprender subconsultas y funciones</li><li>Nociones de cómo se estructuran las tablas relacionales</li></ul></div>
-          <div><p class="etiqueta">Perfil de egreso</p><ul class="lista-marcas"><li>Diseñar bases de datos normalizadas</li><li>Crear y administrar índices para optimizar consultas</li><li>Implementar triggers y eventos</li></ul></div>
-        </div>
-      </div>
-
-      <h3 class="titulo-bloque">Temario</h3>
-      <div class="modulos">
-          <div class="modulo">
-            <h4><span>01</span>Vistas</h4>
-            <ul class="temas"><li>Crear vistas</li><li>Modificar vistas</li><li>Vistas indexadas</li><li>Buenas prácticas</li></ul>
-          </div>
-          <div class="modulo">
-            <h4><span>02</span>Funciones definidas por el usuario</h4>
-            <ul class="temas"><li>Funciones escalares</li><li>Funciones de tabla</li><li>Diferencias con los procedimientos almacenados</li></ul>
-          </div>
-          <div class="modulo">
-            <h4><span>03</span>Transacciones y concurrencia</h4>
-            <ul class="temas"><li>BEGIN TRANSACTION</li><li>COMMIT</li><li>ROLLBACK</li><li>Niveles de aislamiento</li><li>Bloqueos</li><li>Interbloqueos (deadlocks)</li></ul>
-          </div>
-          <div class="modulo">
-            <h4><span>04</span>Índices y optimización</h4>
-            <ul class="temas"><li>¿Qué es un índice?</li><li>Índices clustered vs. nonclustered</li><li>Índices compuestos</li><li>Índices filtrados</li><li>Índices columnstore</li><li>Columnas incluidas (INCLUDE)</li><li>Plan de ejecución</li></ul>
-          </div>
-      </div>
-
-      <div class="proyecto">
-        <div class="cabeza"><h3>Proyecto integrador</h3><p class="etiqueta">PROYECTO 3 DE 3</p></div>
-        <ul class="entregables"><li>Crear índices optimizados</li><li>Analizar el plan de ejecución de una consulta</li><li>Comparar el rendimiento con y sin índices</li></ul>
-      </div>
-
-      <h3 class="titulo-bloque">Al terminar este nivel podrás</h3>
-      <div class="acento"></div>
-      <ul class="logros"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Crear e implementar vistas correctamente.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Crear funciones definidas por el usuario.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Optimizar consultas mediante índices y el análisis de planes de ejecución.</span></li></ul>
-    </div>
-  </section>
 
   <!-- Horarios -->
   <section class="seccion" id="horarios">
@@ -277,20 +129,22 @@
       <p class="eyebrow">Inversión</p>
       <h2 class="titulo">Un precio claro desde el primer mensaje</h2>
       <div class="acento"></div>
-      <div class="precio-curso">
-        <div>
+      <div class="precio">
+        <div class="principal">
           <p class="etiqueta">Pago único · recomendado</p>
           <p class="monto">$2,290<small>MXN</small></p>
-          <p>Pagas tu curso completo al inscribirte y ahorras $210. Ya no hay más pagos.</p>
-          <div class="acciones"><a class="btn btn-primario btn-grande" href="inscripcion.html?curso=SQL%20Server">Apartar mi lugar</a></div>
+          <p class="nota">Pagas tu curso completo al inscribirte y ahorras $210. Ya no hay más pagos.</p>
+          <div class="acciones">
+            <a class="btn btn-primario btn-grande" href="inscripcion.html?curso=SQL%20Server">Apartar mi lugar <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
         </div>
-        <div>
+        <div class="alterno">
           <p class="etiqueta">O en partes</p>
           <h3>4 pagos de $625 MXN</h3>
           <p>$2,500 en total. El primero aparta tu lugar y los otros tres se pagan cada 2 semanas a partir del inicio del curso. Te avisamos por correo antes de cada fecha.</p>
         </div>
+        <p class="medios">Tarjeta o transferencia bancaria (SPEI) · Pago seguro con Stripe</p>
       </div>
-      <p class="medios-pago">Tarjeta o transferencia bancaria (SPEI) · Pago seguro con Stripe</p>
     </div>
   </section>
 
