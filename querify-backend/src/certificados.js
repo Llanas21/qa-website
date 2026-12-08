@@ -11,9 +11,15 @@ const puppeteer = require('puppeteer-core');
 const { config } = require('./db');
 
 const DIR = path.join(__dirname, '..', 'assets', 'certificado');
-const IMAGENES = ['firma_david.png', 'firma_jose.png', 'logo.png'];
-const ANCHO = 1308;
-const ALTO = 924;
+// Diseño del manual de marca (dic 2026): logos oficiales en SVG (de brand/) y firmas.
+const IMAGENES = ['firma_david.png', 'firma_jose.png', 'logo-horizontal_color.svg', 'isotipo_color.svg'];
+const TIPO = { '.png': 'image/png', '.svg': 'image/svg+xml' };
+const ANCHO = 1123;   // A4 horizontal
+const ALTO = 794;
+
+// Color de cada curso según la marca (texto pequeño sobre blanco, contraste ≥ 4.5:1).
+const COLOR_CURSO = { 'Excel': '#107c41', 'SQL Server': '#cc2927', 'Python': '#306998', 'Power BI': '#8a6500' };
+const fechaHoy = () => new Date().toLocaleDateString('es-MX', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'America/Mexico_City' });
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c =>
   ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -25,13 +31,15 @@ const dataUri = (archivo, tipo) => `data:${tipo};base64,${fs.readFileSync(archiv
 function armarHtml({ nombre, curso }) {
   let html = fs.readFileSync(path.join(DIR, 'plantilla.html'), 'utf8');
   for (const img of IMAGENES) {
-    html = html.split(`src="${img}"`).join(`src="${dataUri(path.join(DIR, img), 'image/png')}"`);
+    html = html.split(`src="${img}"`).join(`src="${dataUri(path.join(DIR, img), TIPO[path.extname(img)])}"`);
   }
   for (const fuente of fs.readdirSync(path.join(DIR, 'fuentes'))) {
     html = html.split(`url("fuentes/${fuente}")`).join(`url("${dataUri(path.join(DIR, 'fuentes', fuente), 'font/ttf')}")`);
   }
   return html.split('{{NOMBRE_ALUMNO}}').join(esc(nombre))
-    .split('{{NOMBRE_CURSO}}').join(esc(curso));
+    .split('{{NOMBRE_CURSO}}').join(esc(curso))
+    .split('{{COLOR_CURSO}}').join(COLOR_CURSO[curso] || '#012d87')
+    .split('{{FECHA}}').join(esc(fechaHoy()));
 }
 
 async function abrirNavegador() {
