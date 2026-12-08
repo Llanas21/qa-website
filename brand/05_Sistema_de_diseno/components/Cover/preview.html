@@ -1,0 +1,33 @@
+<!-- @dsCard height=330 -->
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;700&display=swap">
+<style>
+body{margin:0;background:var(--surface)}
+.cv{width:960px;height:330px;position:relative;overflow:hidden;background:var(--surface);font-family:var(--font-sans)}
+.band{position:absolute;left:0;top:0;display:block}
+.b900{fill:var(--brand-900)}.b700{fill:var(--brand-700)}.b500{fill:var(--brand-500)}.b200{fill:var(--brand-200)}.ink{fill:var(--ink)}
+.ring{fill:none;stroke:var(--brand-200);stroke-width:22;stroke-linecap:round}
+.q500{fill:var(--brand-500)}.q200{fill:var(--brand-200)}
+.txt{position:absolute;left:64px;top:150px;max-width:880px}
+.nm{font-size:64px;font-weight:700;line-height:.95;color:var(--ink);letter-spacing:-1px;margin:0}
+.tg{font-size:14px;color:var(--muted);margin:14px 0 0}
+</style></head><body>
+<div class="cv">
+<svg class="band" viewBox="0 0 960 110" width="960" height="110" aria-hidden="true">
+<!-- blocks: brand-900 384w, brand-500 208w, brand-200 128w, brand-700 160w, ink 80w; all 110 tall (space-3xl + space-2xl + 6) -->
+<!-- arrangement: a flush strip of unequal bands across the top, darkest first, like the gradient read left to right -->
+<!-- pattern: literal motif, the segmented ring of the Q isotipo, because the logo is a ring cut into five segments; plus two quarter discs -->
+<!-- steps and radii: stroke = space-l (22px), gaps 6deg; corners square (radius-xs on bands is invisible at this scale) -->
+<rect class="b900" x="0" y="0" width="384" height="110"></rect>
+<rect class="b500" x="384" y="0" width="208" height="110"></rect>
+<rect class="b200" x="592" y="0" width="128" height="110"></rect>
+<rect class="b700" x="720" y="0" width="160" height="110"></rect>
+<rect class="ink" x="880" y="0" width="80" height="110"></rect>
+<path class="ring" d="M227.1 105.2 A74 74 0 0 1 245.0 68.5"></path><path class="ring" d="M250.5 63.0 A74 74 0 0 1 289.7 44.7"></path><path class="ring" d="M297.4 44.0 A74 74 0 0 1 339.2 55.2"></path><path class="ring" d="M345.6 59.7 A74 74 0 0 1 370.4 95.1"></path><path class="ring" d="M372.4 102.6 A74 74 0 0 1 369.5 143.3"></path>
+<path class="q500" d="M592 110 A64 64 0 0 1 656 46 L656 110 Z"></path>
+<path class="q200" d="M720 0 A64 64 0 0 0 784 64 L720 64 Z"></path>
+</svg>
+<div class="txt"><h1 class="nm">Querify Analytics<br>Academy</h1><p class="tg">Clara, técnica y cercana.</p></div>
+</div>
+</body></html>

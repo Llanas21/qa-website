@@ -1,0 +1,21 @@
+QUERIFY ANALYTICS ACADEMY · PAQUETE DE IDENTIDAD v1.0 (diciembre 2026)
+=====================================================================
+01_Logotipo
+  SVG/        Vectores en RGB (pantalla, web, edición en Illustrator/Figma/Inkscape)
+  PDF/RGB     Vectores para documentos digitales
+  PDF/CMYK    Vectores para imprenta
+  EPS/RGB, EPS/CMYK   Vectores para proveedores que piden EPS (Illustrator los abre directamente)
+  PNG/        Fondo transparente, en dos tamaños
+  JPG/        Fondo blanco (la versión blanca va sobre azul #012D87)
+  Versiones: isotipo, logo-horizontal (isotipo a la izquierda, principal), logo-horizontal-derecha, logo-vertical
+  Colores:   _color (preferente), _azul (una tinta #012D87), _blanco (sobre fondos oscuros), _negro (escala de grises)
+02_Color      Paleta en .ase (Adobe), .gpl (GIMP/Inkscape), .css, .csv y .json con HEX, RGB y CMYK
+03_Tipografia Poppins: descarga, licencia y usos
+04_Plantillas Plantilla de PowerPoint (.pptx) y firma de correo (.html + isotipo PNG)
+05_Manual_y_aplicaciones  Enlaces al manual y a las plantillas de diseño
+06_Legal      Carta de cesión de derechos y pendientes legales
+
+NOTAS IMPORTANTES
+- Los vectores se redibujaron a partir del PNG original del logotipo. Si el diseñador original tiene el archivo fuente (AI), solicítalo y compáralo.
+- Los valores CMYK se calcularon con un perfil genérico. Pide a tu imprenta una prueba de color antes de un tiraje grande; el degradado se imprime en cuatricromía.
+- Archivos AI nativos: no incluidos. Illustrator abre los SVG, PDF y EPS de este paquete y se pueden guardar como .ai.

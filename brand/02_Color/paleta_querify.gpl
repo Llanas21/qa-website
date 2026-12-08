@@ -1,0 +1,34 @@
+GIMP Palette
+Name: Querify Analytics Academy
+Columns: 5
+#
+  1  45 135	brand-900
+  0  64 210	brand-700
+  0 100 252	brand-500
+ 42 136 254	brand-400
+142 186 253	brand-200
+255 255 255	surface
+ 11  27  63	ink
+ 28  42  71	ink-body
+ 51  65  92	ink-soft
+ 90 103 130	muted
+227 232 242	hairline
+255 255 255	on-brand
+230 239 255	on-brand-soft
+ 16 124  65	excel
+ 11  90  46	excel-dark
+ 33 163 102	excel-light
+241 248 244	excel-tint
+204  41  39	sql
+142  26  23	sql-dark
+229  83  61	sql-light
+252 241 240	sql-tint
+ 48 105 152	python
+ 55 118 171	python-blue
+255 212  59	python-yellow
+253 247 227	python-tint
+138 101   0	powerbi
+154  91   0	powerbi-dark
+217 154  11	powerbi-mid
+242 200  17	powerbi-yellow
+253 247 227	powerbi-tint

@@ -1,0 +1,126 @@
+{
+  "manifestVersion": 3,
+  "name": "Querify Analytics Academy — Sistema de diseño",
+  "namespace": "Querify",
+  "files": [
+    "assets/Logotipos/README.md",
+    "components/BloqueObjetivo/README.md",
+    "components/DatosClave/README.md",
+    "components/Encabezado/README.md",
+    "components/Firmas/README.md",
+    "components/FranjaMarca/README.md",
+    "components/ListaLogros/README.md",
+    "components/Modulo/README.md",
+    "components/PiePagina/README.md",
+    "components/ProyectoIntegrador/README.md",
+    "components/RutaAprendizaje/README.md",
+    "components/TituloNivel/README.md",
+    "tokens.css"
+  ],
+  "libraries": [],
+  "components": [
+    {
+      "name": "BloqueObjetivo",
+      "group": "Contenido",
+      "summary": "Párrafo de objetivo seguido de los perfiles de ingreso y egreso en dos columnas."
+    },
+    {
+      "name": "DatosClave",
+      "group": "Portada",
+      "summary": "Fila de cifras del programa en la portada."
+    },
+    {
+      "name": "Encabezado",
+      "group": "Estructura de página",
+      "summary": "Barra superior de todas las páginas interiores de un documento."
+    },
+    {
+      "name": "Firmas",
+      "group": "Contenido",
+      "summary": "Bloque de firmas de los directores para temarios, constancias y cotizaciones."
+    },
+    {
+      "name": "FranjaMarca",
+      "group": "Portada",
+      "summary": "Banda de ancho completo con el degradado de marca."
+    },
+    {
+      "name": "ListaLogros",
+      "group": "Contenido",
+      "summary": "Resultados de aprendizaje con palomitas, bajo un título de sección con línea de acento."
+    },
+    {
+      "name": "Modulo",
+      "group": "Contenido",
+      "summary": "Unidad del temario: número, título y lista de temas."
+    },
+    {
+      "name": "PiePagina",
+      "group": "Estructura de página",
+      "summary": "Pie de las páginas interiores con el nombre de la academia y el número de página."
+    },
+    {
+      "name": "ProyectoIntegrador",
+      "group": "Contenido",
+      "summary": "Bloque destacado para el proyecto de cada nivel."
+    },
+    {
+      "name": "RutaAprendizaje",
+      "group": "Portada",
+      "summary": "Resume los niveles del programa en la portada."
+    },
+    {
+      "name": "TituloNivel",
+      "group": "Contenido",
+      "summary": "Apertura de cada nivel, capítulo o sección mayor de un documento."
+    }
+  ],
+  "assetGroups": [
+    {
+      "name": "Logotipos",
+      "tile": "l",
+      "order": [
+        "querify-logo-horizontal.png",
+        "querify-logo-horizontal-derecha.png",
+        "querify-isotipo.png"
+      ],
+      "files": [
+        {
+          "path": "assets/Logotipos/querify-logo-horizontal.png",
+          "id": "286d2683a15d8e7e12fa1fc29ed2d934"
+        },
+        {
+          "path": "assets/Logotipos/querify-logo-horizontal-derecha.png",
+          "id": "ad21f45983eb09edc3ef32a9a651bf25"
+        },
+        {
+          "path": "assets/Logotipos/querify-isotipo.png",
+          "id": "031bb1c5c9581b79068c0532ca7341f2"
+        }
+      ]
+    }
+  ],
+  "storage": {
+    "files": {
+      "assets/Logotipos/querify-isotipo.png": {
+        "store": "blob",
+        "id": "031bb1c5c9581b79068c0532ca7341f2",
+        "bytes": 441209,
+        "type": "image/png"
+      },
+      "assets/Logotipos/querify-logo-horizontal-derecha.png": {
+        "store": "blob",
+        "id": "ad21f45983eb09edc3ef32a9a651bf25",
+        "bytes": 41393,
+        "type": "image/png"
+      },
+      "assets/Logotipos/querify-logo-horizontal.png": {
+        "store": "blob",
+        "id": "286d2683a15d8e7e12fa1fc29ed2d934",
+        "bytes": 41436,
+        "type": "image/png"
+      }
+    },
+    "blobBytesUsed": 524038
+  }
+}

@@ -1,0 +1,482 @@
+[
+ {
+  "nombre": "brand-900",
+  "hex": "#012D87",
+  "rgb": [
+   1,
+   45,
+   135
+  ],
+  "cmyk": [
+   100,
+   90,
+   17,
+   22
+  ],
+  "uso": "Azul profundo. Títulos principales, números de nivel, inicio de los degradados y fondo de las franjas de marca."
+ },
+ {
+  "nombre": "brand-700",
+  "hex": "#0040D2",
+  "rgb": [
+   0,
+   64,
+   210
+  ],
+  "cmyk": [
+   94,
+   80,
+   0,
+   0
+  ],
+  "uso": "Azul medio. Tramo central de los degradados de marca y enlaces."
+ },
+ {
+  "nombre": "brand-500",
+  "hex": "#0064FC",
+  "rgb": [
+   0,
+   100,
+   252
+  ],
+  "cmyk": [
+   84,
+   64,
+   0,
+   0
+  ],
+  "uso": "Azul eléctrico. Final de los degradados y punto de partida de las líneas de acento (azul → color del curso)."
+ },
+ {
+  "nombre": "brand-400",
+  "hex": "#2A88FE",
+  "rgb": [
+   42,
+   136,
+   254
+  ],
+  "cmyk": [
+   76,
+   48,
+   0,
+   0
+  ],
+  "uso": "Azul claro. Solo decorativo o en texto de 24px o más (3.6:1 sobre blanco)."
+ },
+ {
+  "nombre": "brand-200",
+  "hex": "#8EBAFD",
+  "rgb": [
+   142,
+   186,
+   253
+  ],
+  "cmyk": [
+   41,
+   20,
+   0,
+   0
+  ],
+  "uso": "Azul pastel. Texto de apoyo sobre franjas azul profundo, barra del Nivel 1 en la ruta de aprendizaje. No usar como texto sobre blanco."
+ },
+ {
+  "nombre": "surface",
+  "hex": "#FFFFFF",
+  "rgb": [
+   255,
+   255,
+   255
+  ],
+  "cmyk": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "uso": "Fondo de todas las piezas. La marca siempre trabaja sobre blanco."
+ },
+ {
+  "nombre": "ink",
+  "hex": "#0B1B3F",
+  "rgb": [
+   11,
+   27,
+   63
+  ],
+  "cmyk": [
+   87,
+   77,
+   54,
+   76
+  ],
+  "uso": "Texto principal: títulos de módulo y nombres. 16:1 sobre surface."
+ },
+ {
+  "nombre": "ink-body",
+  "hex": "#1C2A47",
+  "rgb": [
+   28,
+   42,
+   71
+  ],
+  "cmyk": [
+   94,
+   80,
+   42,
+   67
+  ],
+  "uso": "Párrafos: objetivos, perfiles, logros."
+ },
+ {
+  "nombre": "ink-soft",
+  "hex": "#33415C",
+  "rgb": [
+   51,
+   65,
+   92
+  ],
+  "cmyk": [
+   95,
+   82,
+   41,
+   36
+  ],
+  "uso": "Viñetas de los temarios y textos secundarios."
+ },
+ {
+  "nombre": "muted",
+  "hex": "#5A6782",
+  "rgb": [
+   90,
+   103,
+   130
+  ],
+  "cmyk": [
+   74,
+   61,
+   33,
+   12
+  ],
+  "uso": "Etiquetas en mayúsculas (OBJETIVO, PERFIL DE INGRESO), pies de página y descripciones cortas. 5.9:1 sobre surface."
+ },
+ {
+  "nombre": "hairline",
+  "hex": "#E3E8F2",
+  "rgb": [
+   227,
+   232,
+   242
+  ],
+  "cmyk": [
+   9,
+   6,
+   2,
+   0
+  ],
+  "uso": "Líneas divisorias de 1px: encabezado, separadores de módulos y de datos clave."
+ },
+ {
+  "nombre": "on-brand",
+  "hex": "#FFFFFF",
+  "rgb": [
+   255,
+   255,
+   255
+  ],
+  "cmyk": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "uso": "Texto sobre las franjas en degradado azul."
+ },
+ {
+  "nombre": "on-brand-soft",
+  "hex": "#E6EFFF",
+  "rgb": [
+   230,
+   239,
+   255
+  ],
+  "cmyk": [
+   7,
+   3,
+   0,
+   0
+  ],
+  "uso": "Párrafos sobre las franjas en degradado azul."
+ },
+ {
+  "nombre": "excel",
+  "hex": "#107C41",
+  "rgb": [
+   16,
+   124,
+   65
+  ],
+  "cmyk": [
+   93,
+   28,
+   100,
+   17
+  ],
+  "uso": "Color secundario del curso de Excel: etiquetas, números de módulo, viñetas y palomitas."
+ },
+ {
+  "nombre": "excel-dark",
+  "hex": "#0B5A2E",
+  "rgb": [
+   11,
+   90,
+   46
+  ],
+  "cmyk": [
+   92,
+   40,
+   100,
+   43
+  ],
+  "uso": "Inicio del degradado de Excel (palabra EXCEL de la portada)."
+ },
+ {
+  "nombre": "excel-light",
+  "hex": "#21A366",
+  "rgb": [
+   33,
+   163,
+   102
+  ],
+  "cmyk": [
+   84,
+   10,
+   85,
+   1
+  ],
+  "uso": "Final del degradado de Excel."
+ },
+ {
+  "nombre": "excel-tint",
+  "hex": "#F1F8F4",
+  "rgb": [
+   241,
+   248,
+   244
+  ],
+  "cmyk": [
+   4,
+   0,
+   4,
+   0
+  ],
+  "uso": "Fondo del bloque de proyecto integrador en Excel."
+ },
+ {
+  "nombre": "sql",
+  "hex": "#CC2927",
+  "rgb": [
+   204,
+   41,
+   39
+  ],
+  "cmyk": [
+   13,
+   100,
+   100,
+   5
+  ],
+  "uso": "Color secundario del curso de SQL Server."
+ },
+ {
+  "nombre": "sql-dark",
+  "hex": "#8E1A17",
+  "rgb": [
+   142,
+   26,
+   23
+  ],
+  "cmyk": [
+   27,
+   100,
+   100,
+   35
+  ],
+  "uso": "Inicio del degradado de SQL."
+ },
+ {
+  "nombre": "sql-light",
+  "hex": "#E5533D",
+  "rgb": [
+   229,
+   83,
+   61
+  ],
+  "cmyk": [
+   4,
+   87,
+   95,
+   0
+  ],
+  "uso": "Final del degradado de SQL."
+ },
+ {
+  "nombre": "sql-tint",
+  "hex": "#FCF1F0",
+  "rgb": [
+   252,
+   241,
+   240
+  ],
+  "cmyk": [
+   0,
+   5,
+   3,
+   0
+  ],
+  "uso": "Fondo del bloque de proyecto integrador en SQL."
+ },
+ {
+  "nombre": "python",
+  "hex": "#306998",
+  "rgb": [
+   48,
+   105,
+   152
+  ],
+  "cmyk": [
+   92,
+   62,
+   20,
+   4
+  ],
+  "uso": "Color secundario del curso de Python en texto pequeño (azul oscuro del logo de Python)."
+ },
+ {
+  "nombre": "python-blue",
+  "hex": "#3776AB",
+  "rgb": [
+   55,
+   118,
+   171
+  ],
+  "cmyk": [
+   86,
+   53,
+   11,
+   0
+  ],
+  "uso": "Inicio del degradado de Python (azul del logo)."
+ },
+ {
+  "nombre": "python-yellow",
+  "hex": "#FFD43B",
+  "rgb": [
+   255,
+   212,
+   59
+  ],
+  "cmyk": [
+   0,
+   16,
+   93,
+   0
+  ],
+  "uso": "Final del degradado de Python (amarillo del logo). Nunca como texto pequeño sobre blanco."
+ },
+ {
+  "nombre": "python-tint",
+  "hex": "#FDF7E3",
+  "rgb": [
+   253,
+   247,
+   227
+  ],
+  "cmyk": [
+   0,
+   2,
+   12,
+   0
+  ],
+  "uso": "Fondo del bloque de proyecto integrador en Python."
+ },
+ {
+  "nombre": "powerbi",
+  "hex": "#8A6500",
+  "rgb": [
+   138,
+   101,
+   0
+  ],
+  "cmyk": [
+   40,
+   56,
+   100,
+   25
+  ],
+  "uso": "Color secundario del curso de Power BI en texto pequeño (dorado oscuro legible)."
+ },
+ {
+  "nombre": "powerbi-dark",
+  "hex": "#9A5B00",
+  "rgb": [
+   154,
+   91,
+   0
+  ],
+  "cmyk": [
+   31,
+   68,
+   100,
+   23
+  ],
+  "uso": "Inicio del degradado de Power BI."
+ },
+ {
+  "nombre": "powerbi-mid",
+  "hex": "#D99A0B",
+  "rgb": [
+   217,
+   154,
+   11
+  ],
+  "cmyk": [
+   15,
+   42,
+   100,
+   1
+  ],
+  "uso": "Tramo medio del degradado de Power BI."
+ },
+ {
+  "nombre": "powerbi-yellow",
+  "hex": "#F2C811",
+  "rgb": [
+   242,
+   200,
+   17
+  ],
+  "cmyk": [
+   6,
+   20,
+   100,
+   0
+  ],
+  "uso": "Amarillo del logo de Power BI: final de degradados y líneas decorativas. Nunca como texto pequeño sobre blanco."
+ },
+ {
+  "nombre": "powerbi-tint",
+  "hex": "#FDF7E3",
+  "rgb": [
+   253,
+   247,
+   227
+  ],
+  "cmyk": [
+   0,
+   2,
+   12,
+   0
+  ],
+  "uso": "Fondo del bloque de proyecto integrador en Power BI."
+ }
+]

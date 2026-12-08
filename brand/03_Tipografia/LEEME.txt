@@ -1,0 +1,17 @@
+TIPOGRAFÍA OFICIAL: POPPINS
+===========================
+Familia: Poppins (Indian Type Foundry), distribuida por Google Fonts.
+Licencia: SIL Open Font License 1.1. Permite uso comercial, en impresos, web, video y logotipos sin costo.
+
+Descarga (todos los pesos): https://fonts.google.com/specimen/Poppins
+Instala en tu computadora: Light 300, Regular 400, Medium 500, SemiBold 600, Bold 700 y ExtraBold 800.
+
+Uso por peso
+- Light 300 ........ párrafos largos y frases de promesa
+- Regular 400 ...... listas, viñetas y el logotipo
+- Medium 500 ....... subtítulos y datos destacados
+- SemiBold 600 ..... títulos y etiquetas
+- Bold 700 ......... números de nivel
+- ExtraBold 800 .... palabra de la herramienta en portadas
+
+Fuente de respaldo (correo, Office sin Poppins): Segoe UI, después Arial.

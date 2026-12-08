@@ -1,0 +1,15 @@
+MANUAL DE MARCA Y APLICACIONES
+==============================
+Estas piezas son archivos de diseño editables en línea. Para obtener el PDF: abre cada enlace y usa Compartir › Exportar › PDF (todas las mesas de trabajo).
+
+- Manual de identidad (21 páginas): https://claude.ai/artifact/NqUnzLDJRv4YRuyHxU7sN8
+- Aplicaciones (Instagram, historias, anuncio, certificado, material educativo, firma): https://claude.ai/artifact/XP4NvrZ64isBmcndpHBRf8
+- Sistema de diseño (colores, tipografía y componentes): https://claude.ai/artifact/2R3tBXWYnvSpT1ppxNkwqh
+- Temarios: Excel, SQL Server, Python y Power BI (lienzos ya creados).
+	Excel: https://claude.ai/artifact/2UNPoPLUsxPFNzCuPufG1f#page-dcb81aee8d83
+	SQL: https://claude.ai/artifact/Re2YY5x8oe7rpZwmux7dck#page-dcb81aee8d83
+	Python: https://claude.ai/artifact/Xn5f2CqQKH5pHbav8txUuE#page-dcb81aee8d83
+	Power BI: https://claude.ai/artifact/FdsjGvnXJJu1S3FT5uQkKM#page-dcb81aee8d83
+
+Las publicaciones de Instagram se exportan como PNG a 1080 × 1080, 1080 × 1350 y 1080 × 1920 px.
+

@@ -1,0 +1,179 @@
+/* Querify Analytics Academy — Sistema de diseño — generated from tokens.json */
+:root, [data-theme="claro"] {
+  --brand-900: #012d87; /* Azul profundo. Títulos principales, números de nivel, inicio de los degradados y fondo de las franjas de marca. */
+  --brand-700: #0040d2; /* Azul medio. Tramo central de los degradados de marca y enlaces. */
+  --brand-500: #0064fc; /* Azul eléctrico. Final de los degradados y punto de partida de las líneas de acento (azul → color del curso). */
+  --brand-400: #2a88fe; /* Azul claro. Solo decorativo o en texto de 24px o más (3.6:1 sobre blanco). */
+  --brand-200: #8ebafd; /* Azul pastel. Texto de apoyo sobre franjas azul profundo, barra del Nivel 1 en la ruta de aprendizaje. No usar como texto sobre blanco. */
+  --surface: #ffffff; /* Fondo de todas las piezas. La marca siempre trabaja sobre blanco. */
+  --ink: #0b1b3f; /* Texto principal: títulos de módulo y nombres. 16:1 sobre surface. */
+  --ink-body: #1c2a47; /* Párrafos: objetivos, perfiles, logros. */
+  --ink-soft: #33415c; /* Viñetas de los temarios y textos secundarios. */
+  --muted: #5a6782; /* Etiquetas en mayúsculas (OBJETIVO, PERFIL DE INGRESO), pies de página y descripciones cortas. 5.9:1 sobre surface. */
+  --hairline: #e3e8f2; /* Líneas divisorias de 1px: encabezado, separadores de módulos y de datos clave. */
+  --on-brand: #ffffff; /* Texto sobre las franjas en degradado azul. */
+  --on-brand-soft: #e6efff; /* Párrafos sobre las franjas en degradado azul. */
+  --excel: #107c41; /* Color secundario del curso de Excel: etiquetas, números de módulo, viñetas y palomitas. */
+  --excel-dark: #0b5a2e; /* Inicio del degradado de Excel (palabra EXCEL de la portada). */
+  --excel-light: #21a366; /* Final del degradado de Excel. */
+  --excel-tint: #f1f8f4; /* Fondo del bloque de proyecto integrador en Excel. */
+  --sql: #cc2927; /* Color secundario del curso de SQL Server. */
+  --sql-dark: #8e1a17; /* Inicio del degradado de SQL. */
+  --sql-light: #e5533d; /* Final del degradado de SQL. */
+  --sql-tint: #fcf1f0; /* Fondo del bloque de proyecto integrador en SQL. */
+  --python: #306998; /* Color secundario del curso de Python en texto pequeño (azul oscuro del logo de Python). */
+  --python-blue: #3776ab; /* Inicio del degradado de Python (azul del logo). */
+  --python-yellow: #ffd43b; /* Final del degradado de Python (amarillo del logo). Nunca como texto pequeño sobre blanco. */
+  --python-tint: #fdf7e3; /* Fondo del bloque de proyecto integrador en Python. */
+  --powerbi: #8a6500; /* Color secundario del curso de Power BI en texto pequeño (dorado oscuro legible). */
+  --powerbi-dark: #9a5b00; /* Inicio del degradado de Power BI. */
+  --powerbi-mid: #d99a0b; /* Tramo medio del degradado de Power BI. */
+  --powerbi-yellow: #f2c811; /* Amarillo del logo de Power BI: final de degradados y líneas decorativas. Nunca como texto pequeño sobre blanco. */
+  --powerbi-tint: #fdf7e3; /* Fondo del bloque de proyecto integrador en Power BI. */
+}
+:root {
+  --space-xs: 4px; /* Entre una cifra y su descripción; entre eyebrow y título. */
+  --space-s: 8px; /* Entre título de módulo y su lista. */
+  --space-m: 14px; /* Bajo el encabezado de página; entre título de sección y su contenido. */
+  --space-l: 22px; /* Padding interno del bloque de proyecto integrador; filas de logros. */
+  --space-xl: 30px; /* Entre bloques de una página (objetivo, perfiles, temario). */
+  --space-2xl: 40px; /* Margen superior de página y espacio entre columnas. */
+  --space-3xl: 64px; /* Margen lateral de toda pieza A4 y padding lateral de las franjas. */
+  --radius-xs: 2px; /* Líneas de acento de 3px y barras de la ruta de aprendizaje. */
+  --radius-m: 14px; /* Bloque de proyecto integrador (el único bloque con fondo). */
+  --radius-pill: 999px; /* Píldoras y etiquetas redondeadas, si se usan fuera de los temarios. */
+  --pagina-ancho: 794px; /* Ancho de una página A4 a 96 ppp. */
+  --pagina-alto: 1123px; /* Alto de una página A4 a 96 ppp. */
+  --linea-acento-ancho: 56px; /* Largo de la línea de acento bajo los títulos. */
+  --linea-acento-grosor: 3px; /* Grosor de la línea de acento y de las barras de nivel. */
+  --marca-agua-opacidad: 0.09; /* Opacidad del isotipo como marca de agua en portada (0.07 en certificación). */
+  --font-sans: Poppins, "Segoe UI", system-ui, sans-serif;
+  --text-display-herramienta: 800 150px/0.95 var(--font-sans); /* Nombre de la herramienta en la portada (EXCEL, SQL). Siempre en mayúsculas, con el degradado del curso y letterSpacing -4px. Bajar a 106–132px si la palabra es larga (PYTHON, POWER BI). */
+  --text-display-intro: 300 38px/1 var(--font-sans); /* Palabra «Aprende» sobre el nombre de la herramienta, en brand-900. */
+  --text-display-subtitulo: 500 28px/1.2 var(--font-sans); /* «DE CERO A EXPERTO», en mayúsculas y brand-900. */
+  --text-lead: 300 18px/1.55 var(--font-sans); /* Frase de promesa bajo el título de portada, en ink-soft. */
+  --text-numero-nivel: 700 72px/1 var(--font-sans); /* Número de nivel (01, 02, 03) en degradado brand-900 → brand-500. */
+  --text-titulo-nivel: 600 30px/1.15 var(--font-sans); /* Nombre del nivel junto al número, en brand-900. */
+  --text-titulo-seccion: 600 18px/1.3 var(--font-sans); /* Títulos de sección: Temario, Al terminar este nivel podrás. En brand-900. */
+  --text-dato-clave: 600 22px/1.1 var(--font-sans); /* Cifras de los datos clave de portada (24 horas, 8 semanas). */
+  --text-titulo-modulo: 600 14.5px/1.4 var(--font-sans); /* Nombre de cada módulo, en ink. */
+  --text-cuerpo: 300 14px/1.65 var(--font-sans); /* Párrafos de objetivo y certificación, en ink-body. */
+  --text-lista: 400 12.5px/1.7 var(--font-sans); /* Perfiles de ingreso/egreso y logros, en ink-body. */
+  --text-vineta: 400 12px/1.7 var(--font-sans); /* Temas dentro de cada módulo, en ink-soft; el marcador va en el color del curso. */
+  --text-eyebrow: 600 11px/1.4 var(--font-sans); /* Etiqueta superior en MAYÚSCULAS y color del curso: NIVEL 1, PROGRAMA COMPLETO · 3 NIVELES. */
+  --text-etiqueta: 600 10.5px/1.4 var(--font-sans); /* Etiquetas de bloque en MAYÚSCULAS y muted: OBJETIVO, PERFIL DE INGRESO. */
+  --text-numero-modulo: 600 13px/1.4 var(--font-sans); /* Número de módulo (01, 02…) en el color del curso. */
+  --text-pie: 500 9.5px/1.4 var(--font-sans); /* Encabezados y pies de página, en muted. */
+}
+.display-herramienta {
+  font-family: var(--font-sans);
+  font-size: 150px;
+  line-height: 0.95;
+  font-weight: 800;
+  letter-spacing: -4px;
+}
+.display-intro {
+  font-family: var(--font-sans);
+  font-size: 38px;
+  line-height: 1;
+  font-weight: 300;
+  letter-spacing: 0;
+}
+.display-subtitulo {
+  font-family: var(--font-sans);
+  font-size: 28px;
+  line-height: 1.2;
+  font-weight: 500;
+  letter-spacing: 7px;
+}
+.lead {
+  font-family: var(--font-sans);
+  font-size: 18px;
+  line-height: 1.55;
+  font-weight: 300;
+  letter-spacing: 0;
+}
+.numero-nivel {
+  font-family: var(--font-sans);
+  font-size: 72px;
+  line-height: 1;
+  font-weight: 700;
+  letter-spacing: -2px;
+}
+.titulo-nivel {
+  font-family: var(--font-sans);
+  font-size: 30px;
+  line-height: 1.15;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.titulo-seccion {
+  font-family: var(--font-sans);
+  font-size: 18px;
+  line-height: 1.3;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.dato-clave {
+  font-family: var(--font-sans);
+  font-size: 22px;
+  line-height: 1.1;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.titulo-modulo {
+  font-family: var(--font-sans);
+  font-size: 14.5px;
+  line-height: 1.4;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.cuerpo {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.65;
+  font-weight: 300;
+  letter-spacing: 0;
+}
+.lista {
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+  line-height: 1.7;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.vineta {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  line-height: 1.7;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.eyebrow {
+  font-family: var(--font-sans);
+  font-size: 11px;
+  line-height: 1.4;
+  font-weight: 600;
+  letter-spacing: 3px;
+}
+.etiqueta {
+  font-family: var(--font-sans);
+  font-size: 10.5px;
+  line-height: 1.4;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+}
+.numero-modulo {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 1.4;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.pie {
+  font-family: var(--font-sans);
+  font-size: 9.5px;
+  line-height: 1.4;
+  font-weight: 500;
+  letter-spacing: 0;
+}

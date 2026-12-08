@@ -16,6 +16,8 @@ querify-backend/       Node.js (Express + PostgreSQL) API, admin panel, payments
 ESTADO.md              Living project-status doc — read this first when resuming work
 ```
 
+`brand/` (added 7 dic 2026) holds the owner's official brand package v1.0 — the screen/code subset of `Querify_Analytics_Marca` (logos in SVG and PNG in every version/color, palette in CSS/JSON/CSV/ASE/GPL, Poppins notes, the PowerPoint template and email signature, and the design system's tokens and components in `05_Sistema_de_diseno/`); print formats (EPS, PDF, JPG) were left out on purpose and stay on the owner's desktop. Use these files (never redraw the logo) and the `querify-brand` skill for anything branded. Note the live site predates this package: its palette (`#2563EB`) and styles don't follow the brand guide (`brand-900 #012D87`) yet.
+
 `ESTADO.md` (Spanish) is the actual source of truth for project state, decisions already made, and what's pending for production. Read it before making architecture-level suggestions.
 
 ## Commands

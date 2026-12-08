@@ -1,0 +1,33 @@
+/* Querify Analytics Academy — paleta oficial */
+:root {
+  --brand-900: #012d87;
+  --brand-700: #0040d2;
+  --brand-500: #0064fc;
+  --brand-400: #2a88fe;
+  --brand-200: #8ebafd;
+  --surface: #ffffff;
+  --ink: #0b1b3f;
+  --ink-body: #1c2a47;
+  --ink-soft: #33415c;
+  --muted: #5a6782;
+  --hairline: #e3e8f2;
+  --on-brand: #ffffff;
+  --on-brand-soft: #e6efff;
+  --excel: #107c41;
+  --excel-dark: #0b5a2e;
+  --excel-light: #21a366;
+  --excel-tint: #f1f8f4;
+  --sql: #cc2927;
+  --sql-dark: #8e1a17;
+  --sql-light: #e5533d;
+  --sql-tint: #fcf1f0;
+  --python: #306998;
+  --python-blue: #3776ab;
+  --python-yellow: #ffd43b;
+  --python-tint: #fdf7e3;
+  --powerbi: #8a6500;
+  --powerbi-dark: #9a5b00;
+  --powerbi-mid: #d99a0b;
+  --powerbi-yellow: #f2c811;
+  --powerbi-tint: #fdf7e3;
+}
