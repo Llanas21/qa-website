@@ -1,0 +1,252 @@
+/* =============================================================
+   Querify Analytics Academy — estilos del sitio (identidad v1.0, dic 2026)
+   Fuente de verdad: brand/05_Sistema_de_diseno (tokens y componentes) y el
+   manual de identidad. Reglas que no se rompen aquí:
+   - Fondo blanco y mucho aire; el contenido se ordena con espacio y líneas
+     de 1px, no con cajas ni sombras. Un solo bloque con fondo por sección.
+   - Azul de marca como principal; el color del curso solo como acento.
+   - Degradados únicamente en la palabra de la herramienta, números,
+     líneas de acento y la franja de marca. Nunca en fondos de página.
+   - Solo Poppins. Títulos con mayúscula inicial; etiquetas en MAYÚSCULAS
+     espaciadas. Peso 300 solo en párrafos.
+   - Amarillos (Python, Power BI) nunca como texto pequeño.
+   La escala tipográfica del sistema de diseño es para hoja A4; en pantalla
+   se sube proporcionalmente (cuerpo 17px en vez de 14px).
+   ============================================================= */
+
+:root {
+  /* Azules de marca */
+  --brand-900: #012d87;
+  --brand-700: #0040d2;
+  --brand-500: #0064fc;
+  --brand-400: #2a88fe;
+  --brand-200: #8ebafd;
+  --brand-50: #f2f6ff;      /* fondo muy claro de la paleta (manual · usos correctos) para el único bloque destacado */
+  /* Neutros */
+  --surface: #ffffff;
+  --ink: #0b1b3f;
+  --ink-body: #1c2a47;
+  --ink-soft: #33415c;
+  --muted: #5a6782;
+  --hairline: #e3e8f2;
+  --on-brand: #ffffff;
+  --on-brand-soft: #e6efff;
+  /* Cursos (texto pequeño · degradado · fondo suave) */
+  --excel: #107c41;  --excel-dark: #0b5a2e;  --excel-light: #21a366;  --excel-tint: #f1f8f4;
+  --sql: #cc2927;    --sql-dark: #8e1a17;    --sql-light: #e5533d;    --sql-tint: #fcf1f0;
+  --python: #306998; --python-blue: #3776ab; --python-yellow: #ffd43b; --python-tint: #fdf7e3;
+  --powerbi: #8a6500; --powerbi-dark: #9a5b00; --powerbi-mid: #d99a0b; --powerbi-yellow: #f2c811; --powerbi-tint: #fdf7e3;
+  /* Degradados */
+  --grad-marca: linear-gradient(120deg, var(--brand-900) 0%, var(--brand-700) 60%, var(--brand-500) 100%);
+  --grad-numero: linear-gradient(120deg, var(--brand-900), var(--brand-500));
+
+  --font: "Poppins", "Segoe UI", system-ui, sans-serif;
+  --radius-m: 14px;
+  --ancho: 1160px;
+  --lado: 32px;
+}
+
+/* Color de acento por curso: cada bloque de curso declara data-curso. */
+[data-curso="excel"]   { --curso: var(--excel);   --curso-tint: var(--excel-tint);   --curso-grad: linear-gradient(120deg, var(--excel-dark) 0%, var(--excel) 45%, var(--excel-light) 100%); }
+[data-curso="sql"]     { --curso: var(--sql);     --curso-tint: var(--sql-tint);     --curso-grad: linear-gradient(120deg, var(--sql-dark) 0%, var(--sql) 45%, var(--sql-light) 100%); }
+[data-curso="python"]  { --curso: var(--python);  --curso-tint: var(--python-tint);  --curso-grad: linear-gradient(120deg, var(--python) 0%, var(--python-blue) 55%, var(--python-yellow) 100%); }
+[data-curso="powerbi"] { --curso: var(--powerbi); --curso-tint: var(--powerbi-tint); --curso-grad: linear-gradient(120deg, var(--powerbi-dark) 0%, var(--powerbi-mid) 55%, var(--powerbi-yellow) 100%); }
+
+/* ---------------- Base ---------------- */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--surface);
+  color: var(--ink-body);
+  font-family: var(--font);
+  font-size: 17px;
+  font-weight: 300;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+img, svg { display: block; max-width: 100%; }
+a { color: var(--brand-700); text-decoration: none; }
+a:hover { color: var(--brand-900); }
+h1, h2, h3, h4, p { margin: 0; }
+h1, h2, h3, h4 { color: var(--brand-900); font-weight: 600; line-height: 1.15; }
+b, strong { font-weight: 600; }
+:focus-visible { outline: 2px solid var(--brand-500); outline-offset: 3px; border-radius: 4px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.contenedor { width: 100%; max-width: var(--ancho); margin: 0 auto; padding: 0 var(--lado); }
+.seccion { padding: 104px 0; }
+.seccion + .seccion { border-top: 1px solid var(--hairline); }
+
+/* ---------------- Tipografía de marca ---------------- */
+.eyebrow {
+  display: flex; align-items: center; gap: 12px;
+  font-size: 12px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase;
+  color: var(--curso, var(--brand-700));
+}
+.eyebrow::before { content: ""; width: 24px; height: 2px; background: currentColor; flex: 0 0 auto; }
+.etiqueta { font-size: 11.5px; font-weight: 600; letter-spacing: 2.5px; text-transform: uppercase; color: var(--muted); }
+.titulo { font-size: 40px; letter-spacing: -0.5px; margin-top: 18px; max-width: 760px; }
+.acento { width: 56px; height: 3px; border-radius: 2px; margin-top: 22px; background: linear-gradient(90deg, var(--brand-500), var(--curso, var(--brand-900))); }
+.lead { font-size: 19px; font-weight: 300; line-height: 1.6; color: var(--ink-soft); max-width: 640px; }
+.cabeza-seccion .lead { margin-top: 22px; }
+.palabra-herramienta {
+  font-weight: 800; text-transform: uppercase; letter-spacing: -0.03em; line-height: .95;
+  background: var(--curso-grad); -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.numero {
+  font-weight: 700; letter-spacing: -2px; line-height: 1;
+  background: var(--grad-numero); -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+
+/* ---------------- Botones ---------------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  min-height: 48px; padding: 12px 26px; border-radius: 999px;
+  font-family: var(--font); font-size: 15.5px; font-weight: 600; line-height: 1.2;
+  border: 1.5px solid transparent; cursor: pointer; text-align: center;
+  transition: background-color .15s, color .15s, border-color .15s;
+}
+.btn svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.btn-primario { background: var(--brand-900); color: var(--on-brand); }
+.btn-primario:hover { background: var(--brand-700); color: var(--on-brand); }
+.btn-secundario { border-color: var(--brand-900); color: var(--brand-900); background: transparent; }
+.btn-secundario:hover { background: var(--brand-50); color: var(--brand-900); }
+.btn-claro { background: var(--surface); color: var(--brand-900); }
+.btn-claro:hover { background: var(--on-brand-soft); color: var(--brand-900); }
+.btn-contorno-claro { border-color: rgba(255,255,255,.7); color: var(--on-brand); }
+.btn-contorno-claro:hover { border-color: #fff; background: rgba(255,255,255,.08); color: var(--on-brand); }
+.btn-grande { min-height: 54px; padding: 14px 30px; font-size: 16.5px; }
+.acciones { display: flex; flex-wrap: wrap; gap: 14px; }
+
+/* ---------------- Encabezado ---------------- */
+.cabecera { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,.96); border-bottom: 1px solid var(--hairline); backdrop-filter: saturate(1.2) blur(6px); }
+.cabecera .contenedor { display: flex; align-items: center; gap: 32px; height: 80px; }
+.marca img { height: 46px; width: auto; }   /* ≥140px de ancho: tamaño mínimo del logo horizontal */
+.nav { display: flex; gap: 30px; margin-left: auto; }
+.nav a { font-size: 15px; font-weight: 500; color: var(--ink-soft); }
+.nav a:hover { color: var(--brand-900); }
+.cabecera .btn { min-height: 44px; padding: 10px 22px; font-size: 14.5px; }
+.nav .btn { display: none; }   /* el botón dentro del menú solo se ve en celular */
+.nav-toggle { display: none; margin-left: auto; width: 44px; height: 44px; border: 1px solid var(--hairline); border-radius: 999px; background: #fff; cursor: pointer; align-items: center; justify-content: center; }
+.nav-toggle svg { width: 20px; height: 20px; fill: none; stroke: var(--brand-900); stroke-width: 2; stroke-linecap: round; }
+
+/* ---------------- Portada (inicio) ---------------- */
+.portada { position: relative; overflow: hidden; padding: 112px 0 96px; }
+.portada .agua { position: absolute; width: 620px; height: auto; right: -170px; top: 40px; opacity: .09; pointer-events: none; }
+.portada .contenedor { position: relative; }
+.portada h1 { font-size: 64px; letter-spacing: -1.5px; line-height: 1.05; margin-top: 26px; max-width: 820px; }
+.portada .lead { margin-top: 26px; font-size: 20px; }
+.portada .acciones { margin-top: 40px; }
+
+/* Datos clave: cifras separadas por líneas verticales, sin cajas */
+.datos { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 80px; max-width: 920px; }
+.dato { padding: 0 28px; border-left: 1px solid var(--hairline); }
+.dato:first-child { padding-left: 0; border-left: 0; }
+.dato b { display: block; font-size: 26px; font-weight: 600; color: var(--brand-900); line-height: 1.1; }
+.dato span { display: block; margin-top: 6px; font-size: 14px; font-weight: 400; color: var(--muted); }
+
+/* ---------------- Cursos (oferta general: cada curso con su color) ---------------- */
+.cursos { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 64px; }
+.curso { padding: 0 32px; border-left: 1px solid var(--hairline); display: flex; flex-direction: column; }
+.curso:first-child { padding-left: 0; border-left: 0; }
+.curso:last-child { padding-right: 0; }
+.curso .palabra-herramienta { font-size: 40px; }
+.curso .desc { margin-top: 16px; font-size: 15.5px; color: var(--ink-body); }
+.ruta { list-style: none; padding: 0; margin: 28px 0 0; display: grid; gap: 18px; }
+.ruta li { padding-top: 12px; border-top: 3px solid var(--brand-200); }
+.ruta li:nth-child(2) { border-top-color: var(--brand-500); }
+.ruta li:nth-child(3) { border-top-color: var(--brand-900); }
+.ruta .nivel { font-size: 11px; font-weight: 600; letter-spacing: 2px; color: var(--curso); }
+.ruta .nombre { display: block; margin-top: 2px; font-size: 15px; font-weight: 600; color: var(--ink); line-height: 1.35; }
+.curso .horario { margin-top: 26px; font-size: 13.5px; font-weight: 400; line-height: 1.6; color: var(--muted); }
+.curso .ver { margin-top: auto; padding-top: 22px; display: inline-flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 600; color: var(--brand-700); }
+.curso .ver svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; transition: transform .15s; }
+.curso .ver:hover svg { transform: translateX(3px); }
+
+/* ---------------- Propuesta de valor ---------------- */
+.pilares { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 56px; margin-top: 64px; }
+.pilar .numero { font-size: 56px; }
+.pilar h3 { margin-top: 18px; font-size: 21px; }
+.pilar p { margin-top: 10px; font-size: 16px; color: var(--ink-body); }
+
+/* ---------------- Diferenciadores ---------------- */
+.diferenciadores { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 56px; row-gap: 44px; margin-top: 64px; }
+.dif { padding-top: 24px; border-top: 1px solid var(--hairline); }
+.dif svg { width: 28px; height: 28px; fill: none; stroke: var(--brand-900); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.dif h3 { margin-top: 18px; font-size: 18px; color: var(--ink); }
+.dif p { margin-top: 8px; font-size: 15.5px; color: var(--ink-body); }
+
+/* ---------------- Precio: el único bloque con fondo de la página ---------------- */
+.precio { margin-top: 56px; background: var(--brand-50); border-radius: var(--radius-m); padding: 48px 52px; display: grid; grid-template-columns: 1.15fr 1fr; gap: 52px; }
+.precio .principal { padding-right: 52px; border-right: 1px solid var(--hairline); }
+.precio .monto { margin-top: 14px; font-size: 60px; font-weight: 700; letter-spacing: -1.5px; line-height: 1; color: var(--brand-900); }
+.precio .monto small { font-size: 18px; font-weight: 500; letter-spacing: 0; color: var(--muted); margin-left: 6px; }
+.precio .nota { margin-top: 14px; font-size: 16px; color: var(--ink-body); }
+.precio .acciones { margin-top: 30px; }
+.precio .alterno h3 { margin-top: 14px; font-size: 24px; }
+.precio .alterno p { margin-top: 10px; font-size: 15.5px; }
+.precio .medios { grid-column: 1 / -1; padding-top: 24px; border-top: 1px solid var(--hairline); font-size: 14px; font-weight: 400; color: var(--muted); }
+
+/* ---------------- Franja de marca (cierre) ---------------- */
+.franja { background: var(--grad-marca); color: var(--on-brand); padding: 80px 0; }
+.franja .contenedor { display: grid; grid-template-columns: 1.3fr 1fr; gap: 48px; align-items: end; }
+.franja .eyebrow { color: var(--brand-200); }
+.franja h2 { margin-top: 16px; color: var(--on-brand); font-size: 36px; letter-spacing: -0.5px; }
+.franja p { margin-top: 14px; color: var(--on-brand-soft); font-size: 17px; }
+.franja .acciones { justify-content: flex-end; }
+
+/* ---------------- Pie ---------------- */
+.pie { padding: 64px 0 40px; }
+.pie .rejilla { display: grid; grid-template-columns: 1.6fr 1fr 1fr; gap: 48px; }
+.pie .marca img { height: 46px; }
+.pie .lema { margin-top: 18px; font-size: 15px; color: var(--ink-soft); max-width: 340px; }
+.pie h4 { font-size: 11.5px; font-weight: 600; letter-spacing: 2.5px; text-transform: uppercase; color: var(--muted); }
+.pie ul { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 10px; }
+.pie ul a { font-size: 15px; font-weight: 400; color: var(--ink-soft); }
+.pie ul a:hover { color: var(--brand-900); }
+.pie .base { margin-top: 56px; padding-top: 22px; border-top: 1px solid var(--hairline); display: flex; justify-content: space-between; gap: 16px; font-size: 13px; font-weight: 500; color: var(--muted); }
+
+/* ---------------- Responsivo ---------------- */
+@media (max-width: 1080px) {
+  .cursos { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 56px; }
+  .curso:nth-child(3) { padding-left: 0; border-left: 0; }
+  .curso:nth-child(2) { padding-right: 0; }
+}
+@media (max-width: 900px) {
+  :root { --lado: 22px; }
+  .seccion { padding: 80px 0; }
+  .nav-toggle { display: inline-flex; }
+  .cabecera .btn { display: none; }
+  .nav { display: none; position: absolute; top: 80px; left: 0; right: 0; flex-direction: column; gap: 0; background: #fff; border-bottom: 1px solid var(--hairline); padding: 8px var(--lado) 20px; margin: 0; }
+  .nav.open { display: flex; }
+  .nav a { padding: 14px 0; border-bottom: 1px solid var(--hairline); font-size: 16px; }
+  .nav .btn { display: inline-flex; margin-top: 18px; border-bottom: 0; color: var(--on-brand); }
+  .portada { padding: 72px 0 72px; }
+  .portada h1 { font-size: 44px; }
+  .portada .agua { width: 420px; right: -170px; top: 20px; }
+  .titulo { font-size: 32px; }
+  .datos { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 28px; margin-top: 56px; }
+  .dato:nth-child(3) { padding-left: 0; border-left: 0; }
+  .pilares, .diferenciadores { grid-template-columns: 1fr; gap: 40px; }
+  .precio { grid-template-columns: 1fr; padding: 36px 28px; gap: 32px; }
+  .precio .principal { padding-right: 0; border-right: 0; padding-bottom: 32px; border-bottom: 1px solid var(--hairline); }
+  .franja .contenedor { grid-template-columns: 1fr; }
+  .franja .acciones { justify-content: flex-start; }
+  .pie .rejilla { grid-template-columns: 1fr 1fr; }
+  .pie .rejilla > :first-child { grid-column: 1 / -1; }
+}
+@media (max-width: 620px) {
+  .portada h1 { font-size: 36px; letter-spacing: -0.8px; }
+  .portada .lead { font-size: 18px; }
+  .portada .acciones .btn { width: 100%; }
+  .dato b { font-size: 22px; }
+  .dato { padding: 0 16px; }
+  .cursos { grid-template-columns: 1fr; }
+  .curso, .curso:nth-child(n) { padding: 40px 0 0; border-left: 0; border-top: 1px solid var(--hairline); }
+  .curso:first-child { padding-top: 0; border-top: 0; }
+  .precio .monto { font-size: 48px; }
+  .franja h2 { font-size: 28px; }
+  .franja .acciones .btn { width: 100%; }
+  .pie .base { flex-direction: column; }
+}

@@ -3,256 +3,266 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Querify Analytics — Cursos en vivo de Excel, SQL Server, Power BI y Python</title>
-<meta name="description" content="Academia de análisis de datos. Cursos en línea y en vivo de Excel, SQL Server, Power BI y Python por Microsoft Teams. De cero a experto, grupos de 10 y certificado con valor curricular.">
+<title>Querify Analytics Academy — Cursos en vivo de Excel, SQL Server, Power BI y Python</title>
+<meta name="description" content="Aprende a analizar datos como se hace en el trabajo: cursos en vivo de Excel, SQL Server, Power BI y Python por Microsoft Teams, de cero a experto, en grupos de máximo 10 personas y con certificado de competencias.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="icon" type="image/png" href="assets/img/querify-logo.png">
-<link rel="stylesheet" href="assets/css/styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="assets/img/marca/isotipo_color.svg">
+<link rel="icon" type="image/png" href="assets/img/marca/isotipo_color_600px.png">
+<link rel="stylesheet" href="assets/css/marca.css">
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "4857261c966a4a6fae52a9c93bc4251f"}'></script><!-- End Cloudflare Web Analytics -->
 </head>
 <body>
 
-<!-- ===================== HEADER ===================== -->
-<header class="site-header">
-  <div class="container bar">
-    <a class="brand" href="index.html" aria-label="Querify Analytics — inicio">
-      <img class="logo" src="assets/img/querify-logo-completo.png" width="164" height="49" alt="Querify Analytics Academy">
+<header class="cabecera">
+  <div class="contenedor">
+    <a class="marca" href="index.html" aria-label="Querify Analytics Academy — inicio">
+      <img src="assets/img/marca/logo-horizontal_color.svg" width="157" height="46" alt="Querify Analytics Academy">
     </a>
-
     <nav class="nav" id="primary-nav" aria-label="Navegación principal">
       <a href="#cursos">Cursos</a>
-      <a href="#metodo">Cómo funciona</a>
+      <a href="#como-funciona">Cómo funciona</a>
+      <a href="#precio">Precio</a>
+      <a class="btn btn-primario" href="cursos/inscripcion.html">Apartar mi lugar</a>
     </nav>
-
-    <div class="nav-cta">
-      <a class="btn btn-primary" href="cursos/inscripcion.html">Apartar mi lugar</a>
-      <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="primary-nav">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
-      </button>
-    </div>
+    <a class="btn btn-primario" href="cursos/inscripcion.html">Apartar mi lugar</a>
+    <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="primary-nav">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
   </div>
 </header>
 
-<main id="inicio">
+<main>
 
-  <!-- ===================== HERO ===================== -->
-  <section class="hero">
-    <div class="container hero-grid">
-      <div class="hero-copy">
-        <span class="eyebrow on-dark">En vivo por Microsoft Teams</span>
-        <h1>Domina el análisis de datos, <span class="hl">de cero a experto</span>.</h1>
-        <p class="lede">Cursos en línea y en vivo de Excel, SQL Server, Power BI y Python. Grupos pequeños, práctica real y certificado con valor curricular.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary btn-lg" href="cursos/inscripcion.html">
-            Apartar mi lugar
-            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>
-          </a>
-          <a class="btn btn-ghost btn-lg on-dark" href="#cursos">Ver cursos</a>
-          <a class="btn btn-whatsapp btn-lg" href="https://wa.me/528443472957?text=Hola%2C%20tengo%20una%20duda%20sobre%20los%20cursos" target="_blank" rel="noopener">
-            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
-            Preguntar por WhatsApp
-          </a>
-        </div>
-        <div class="hero-meta">
-          <span class="chip"><span class="dot"></span>24 h de práctica</span>
-          <span class="chip"><span class="dot"></span>Grupos de 10</span>
-          <span class="chip"><span class="dot"></span>Certificado incluido</span>
-        </div>
+  <!-- Portada: un solo protagonista, la Q de marca de agua cortada por el borde -->
+  <section class="portada">
+    <img class="agua" src="assets/img/marca/isotipo_color.svg" alt="" aria-hidden="true">
+    <div class="contenedor">
+      <p class="eyebrow">En vivo por Microsoft Teams</p>
+      <h1>Aprende a analizar datos como se hace en el trabajo.</h1>
+      <p class="lead">Cursos en vivo de Excel, SQL Server, Power BI y Python, de cero a experto: en grupos de máximo 10 personas y con proyectos reales.</p>
+      <div class="acciones">
+        <a class="btn btn-primario btn-grande" href="cursos/inscripcion.html">
+          Apartar mi lugar
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn btn-secundario btn-grande" href="https://wa.me/528443472957?text=Hola%2C%20tengo%20una%20duda%20sobre%20los%20cursos" target="_blank" rel="noopener">Preguntar por WhatsApp</a>
       </div>
-    </div>
-
-    <!-- Franja de confianza -->
-    <div class="trust">
-      <div class="container trust-in">
-        <div class="trust-item">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-          <div><div class="n">24 h</div><div class="l">en vivo, 8 semanas</div></div>
-        </div>
-        <div class="trust-item">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7l-9.5 5.5L4 7"/><rect x="3" y="5" width="18" height="14" rx="2"/></svg>
-          <div><div class="n">100%</div><div class="l">online por Teams</div></div>
-        </div>
-        <div class="trust-item">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-8 0v2"/><circle cx="12" cy="7" r="4"/></svg>
-          <div><div class="n">10</div><div class="l">alumnos por grupo</div></div>
-        </div>
-        <div class="trust-item">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M9 14l-1.5 7L12 18l4.5 3L15 14"/></svg>
-          <div><div class="n">Certificado</div><div class="l">con valor curricular</div></div>
-        </div>
+      <div class="datos">
+        <div class="dato"><b>24 horas</b><span>de clase en vivo</span></div>
+        <div class="dato"><b>8 semanas</b><span>de formación</span></div>
+        <div class="dato"><b>Máximo 10</b><span>personas por grupo</span></div>
+        <div class="dato"><b>3 proyectos</b><span>integradores</span></div>
       </div>
     </div>
   </section>
 
-  <!-- ===================== CURSOS ===================== -->
-  <section class="section" id="cursos">
-    <div class="container">
-      <div class="section-head">
-        <span class="eyebrow">Programas</span>
-        <h2>Cuatro rutas, un mismo estándar</h2>
-        <p>Cada curso va de cero a experto en 24 horas, con proyectos integradores y modalidad entre semana o sabatina.</p>
+  <!-- Cursos: oferta general, cada curso conserva su color -->
+  <section class="seccion" id="cursos">
+    <div class="contenedor">
+      <div class="cabeza-seccion">
+        <p class="eyebrow">Programas · de cero a experto</p>
+        <h2 class="titulo">Cuatro herramientas, una ruta de tres niveles</h2>
+        <div class="acento"></div>
+        <p class="lead">Elige la herramienta que hoy pide tu trabajo. Todas siguen el mismo programa: 24 horas en vivo en 8 semanas, tres proyectos integradores y certificado de competencias.</p>
       </div>
 
-      <div class="courses-grid">
-        <!-- Excel -->
-        <article class="course-card">
-          <div class="cc-top">
-            <span class="course-icon">
-              <img src="assets/img/excel.svg" alt="" aria-hidden="true">
-            </span>
-            <span class="code">01 · XLS</span>
-          </div>
-          <h3>Excel</h3>
-          <p class="desc">Domina Excel 365 para negocios y finanzas: fórmulas, tablas dinámicas, dashboards, Power Query y automatización con VBA.</p>
-          <div class="facts"><span>Lun y Mié</span><span>o Sábados</span><span>De cero a experto</span></div>
-          <a class="more" href="cursos/excel.html">Ver detalle <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
-          <a class="stretch" href="cursos/excel.html" aria-label="Ver detalle del curso de Excel"></a>
+      <div class="cursos">
+        <article class="curso" data-curso="excel">
+          <h3 class="palabra-herramienta">Excel</h3>
+          <p class="desc">Domina Excel 365 para negocios, finanzas y análisis de datos.</p>
+          <ol class="ruta">
+            <li><span class="nivel">NIVEL 1</span><span class="nombre">Fundamentos operativos</span></li>
+            <li><span class="nivel">NIVEL 2</span><span class="nombre">Modelado y análisis</span></li>
+            <li><span class="nivel">NIVEL 3</span><span class="nombre">Automatización</span></li>
+          </ol>
+          <p class="horario">Lunes y miércoles · 8:00 p.m.<br>Sábados · 9:00 a.m.</p>
+          <a class="ver" href="cursos/excel.html">Ver temario <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </article>
 
-        <!-- SQL Server -->
-        <article class="course-card">
-          <div class="cc-top">
-            <span class="course-icon">
-              <img src="assets/img/sql-server.svg" alt="" aria-hidden="true">
-            </span>
-            <span class="code">02 · SQL</span>
-          </div>
-          <h3>SQL Server</h3>
-          <p class="desc">Consultas, JOINs, procedimientos, índices, normalización y administración. Conviértete en experto en bases de datos para BI.</p>
-          <div class="facts"><span>Mar y Jue</span><span>o Sábados</span><span>De cero a experto</span></div>
-          <a class="more" href="cursos/sql-server.html">Ver detalle <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
-          <a class="stretch" href="cursos/sql-server.html" aria-label="Ver detalle del curso de SQL Server"></a>
+        <article class="curso" data-curso="sql">
+          <h3 class="palabra-herramienta">SQL</h3>
+          <p class="desc">Conviértete en experto en SQL Server para bases de datos, finanzas y business intelligence.</p>
+          <ol class="ruta">
+            <li><span class="nivel">NIVEL 1</span><span class="nombre">Fundamentos y bases de SQL</span></li>
+            <li><span class="nivel">NIVEL 2</span><span class="nombre">Manipulación y consultas avanzadas</span></li>
+            <li><span class="nivel">NIVEL 3</span><span class="nombre">SQL profesional</span></li>
+          </ol>
+          <p class="horario">Martes y jueves · 8:00 p.m.<br>Sábados · 9:00 a.m.</p>
+          <a class="ver" href="cursos/sql-server.html">Ver temario <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </article>
 
-        <!-- Power BI -->
-        <article class="course-card">
-          <div class="cc-top">
-            <span class="course-icon">
-              <img src="assets/img/power-bi.svg" alt="" aria-hidden="true">
-            </span>
-            <span class="code">03 · PBI</span>
-          </div>
-          <h3>Power BI</h3>
-          <p class="desc">De Power Query a DAX e inteligencia de tiempo. Modela datos, crea dashboards ejecutivos y publica con seguridad (RLS).</p>
-          <div class="facts"><span>Mar y Jue</span><span>o Sábados</span><span>De cero a experto</span></div>
-          <a class="more" href="cursos/power-bi.html">Ver detalle <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
-          <a class="stretch" href="cursos/power-bi.html" aria-label="Ver detalle del curso de Power BI"></a>
+        <article class="curso" data-curso="powerbi">
+          <h3 class="palabra-herramienta">Power BI</h3>
+          <p class="desc">Domina Power BI para negocios, análisis de datos y business intelligence.</p>
+          <ol class="ruta">
+            <li><span class="nivel">NIVEL 1</span><span class="nombre">Esenciales de BI</span></li>
+            <li><span class="nivel">NIVEL 2</span><span class="nombre">Análisis de datos con BI</span></li>
+            <li><span class="nivel">NIVEL 3</span><span class="nombre">Business intelligence</span></li>
+          </ol>
+          <p class="horario">Martes y jueves · 8:00 p.m.<br>Sábados · 9:00 a.m.</p>
+          <a class="ver" href="cursos/power-bi.html">Ver temario <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </article>
 
-        <!-- Python -->
-        <article class="course-card">
-          <div class="cc-top">
-            <span class="course-icon">
-              <img src="assets/img/python.svg" alt="" aria-hidden="true">
-            </span>
-            <span class="code">04 · PY</span>
-          </div>
-          <h3>Python</h3>
-          <p class="desc">Programación desde cero hasta análisis de datos: Pandas, NumPy, visualización, automatización e integración con APIs y Excel.</p>
-          <div class="facts"><span>Lun y Mié</span><span>o Sábados</span><span>De cero a experto</span></div>
-          <a class="more" href="cursos/python.html">Ver detalle <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
-          <a class="stretch" href="cursos/python.html" aria-label="Ver detalle del curso de Python"></a>
+        <article class="curso" data-curso="python">
+          <h3 class="palabra-herramienta">Python</h3>
+          <p class="desc">Domina Python para programación y análisis de datos.</p>
+          <ol class="ruta">
+            <li><span class="nivel">NIVEL 1</span><span class="nombre">Fundamentos de programación</span></li>
+            <li><span class="nivel">NIVEL 2</span><span class="nombre">Manejo de datos</span></li>
+            <li><span class="nivel">NIVEL 3</span><span class="nombre">Automatización y visualización</span></li>
+          </ol>
+          <p class="horario">Lunes y miércoles · 8:00 p.m.<br>Sábados · 9:00 a.m.</p>
+          <a class="ver" href="cursos/python.html">Ver temario <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- ===================== MÉTODO ===================== -->
-  <section class="section method" id="metodo">
-    <div class="container">
-      <div class="section-head">
-        <span class="eyebrow">Cómo funciona</span>
-        <h2>Así aprendes con nosotros</h2>
-        <p>Todo el curso ocurre en vivo dentro de Microsoft Teams. Nada grabado a medias: clases reales con acompañamiento.</p>
+  <!-- Propuesta de valor (manual de identidad, p. 08) -->
+  <section class="seccion">
+    <div class="contenedor">
+      <div class="cabeza-seccion">
+        <p class="eyebrow">Por qué Querify Analytics</p>
+        <h2 class="titulo">En vivo, en grupo pequeño y con proyectos reales</h2>
+        <div class="acento"></div>
       </div>
-      <div class="steps">
-        <div class="step">
-          <span class="num"></span>
-          <h4>Clases en vivo por Teams</h4>
-          <p>Sesiones en tiempo real donde resuelves dudas al momento. Entre semana (1½ h por clase) o sabatino (3 h por clase).</p>
+      <div class="pilares">
+        <div class="pilar">
+          <div class="numero">01</div>
+          <h3>Aprendes haciendo</h3>
+          <p>Cada nivel termina con un proyecto integrador con datos reales.</p>
         </div>
-        <div class="step">
-          <span class="num"></span>
-          <h4>Material y práctica a la mano</h4>
-          <p>Recibes tu acceso, el material de apoyo y los ejercicios en tu espacio del curso. Practicas con datos reales, no solo teoría.</p>
+        <div class="pilar">
+          <div class="numero">02</div>
+          <h3>Nunca vas solo</h3>
+          <p>Grupos de máximo 10 personas y el instructor resuelve tus dudas en vivo.</p>
         </div>
-        <div class="step">
-          <span class="num"></span>
-          <h4>Proyectos y certificado</h4>
-          <p>Cada nivel cierra con un proyecto integrador. Al terminar recibes tu certificado con valor curricular de Querify Analytics.</p>
+        <div class="pilar">
+          <div class="numero">03</div>
+          <h3>Avanzas con ruta clara</h3>
+          <p>Tres niveles, de cero a experto, con temario oficial y certificado.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ===================== TESTIMONIOS =====================
-       Oculta a propósito: todavía no hay testimonios reales de alumnos que
-       mostrar (los de abajo eran de ejemplo). Descomentar este bloque completo
-       cuando ya haya testimonios firmes — junto con el link "Testimonios" del
-       nav en este archivo y en cursos/*.html.
-  <section class="section" id="testimonios">
-    <div class="container">
-      <div class="section-head">
-        <span class="eyebrow">Testimonios</span>
-        <h2>Lo que dicen quienes ya tomaron el curso</h2>
+  <!-- Cómo funciona: diferenciadores (manual, posicionamiento) -->
+  <section class="seccion" id="como-funciona">
+    <div class="contenedor">
+      <div class="cabeza-seccion">
+        <p class="eyebrow">Cómo funciona</p>
+        <h2 class="titulo">Todo el curso ocurre en vivo dentro de Microsoft Teams</h2>
+        <div class="acento"></div>
       </div>
-      <div class="tst-grid">
-        <figure class="tst">
-          <blockquote class="quote">Llegué sin saber nada de bases de datos y salí haciendo mis propias consultas en el trabajo. Los grupos pequeños hacen toda la diferencia.</blockquote>
-          <figcaption class="who"><span class="av">M</span><div><b>Nombre del alumno</b><span>Curso de SQL Server</span></div></figcaption>
-        </figure>
-        <figure class="tst">
-          <blockquote class="quote">Las clases en vivo me permitieron preguntar justo cuando me atoraba. Ahora automatizo reportes que antes me tomaban horas.</blockquote>
-          <figcaption class="who"><span class="av">A</span><div><b>Nombre del alumno</b><span>Curso de Excel</span></div></figcaption>
-        </figure>
-        <figure class="tst">
-          <blockquote class="quote">El proyecto integrador me sirvió para armar mi portafolio. Terminé con un dashboard que hoy uso para presentar resultados.</blockquote>
-          <figcaption class="who"><span class="av">L</span><div><b>Nombre del alumno</b><span>Curso de Power BI</span></div></figcaption>
-        </figure>
+      <div class="diferenciadores">
+        <div class="dif">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m16 13 5.2 3.5a.5.5 0 0 0 .8-.4V7.9a.5.5 0 0 0-.8-.4L16 10.5"/><rect x="2" y="6" width="14" height="12" rx="2"/></svg>
+          <h3>Clases en vivo</h3>
+          <p>Sesiones en tiempo real, no videos pregrabados. Entre semana, 1½ h por clase; sabatino, 3 h por clase.</p>
+        </div>
+        <div class="dif">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          <h3>Grupos de máximo 10</h3>
+          <p>El instructor conoce tu avance y resuelve tus dudas en el momento.</p>
+        </div>
+        <div class="dif">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="M18 17V9M13 17V5M8 17v-3"/></svg>
+          <h3>Proyectos reales</h3>
+          <p>Cada nivel cierra con un proyecto integrador: terminas con tres proyectos para tu portafolio.</p>
+        </div>
+        <div class="dif">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 7 13.5 15.5l-5-5L2 17"/><path d="M16 7h6v6"/></svg>
+          <h3>De cero a experto</h3>
+          <p>Ruta de tres niveles con temario oficial. Empiezas desde lo básico y avanzas al ritmo del grupo.</p>
+        </div>
+        <div class="dif">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4z"/></svg>
+          <h3>Grabaciones</h3>
+          <p>Cada clase queda disponible para que la repases cuando lo necesites.</p>
+        </div>
+        <div class="dif">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.5 12.9 17 22l-5-3-5 3 1.5-9.1"/></svg>
+          <h3>Certificado de competencias</h3>
+          <p>Con valor curricular, al entregar los tres proyectos integradores y con un mínimo de 80% de asistencia.</p>
+        </div>
       </div>
     </div>
   </section>
-  -->
+
+  <!-- Precio: el único bloque con fondo de la página -->
+  <section class="seccion" id="precio">
+    <div class="contenedor">
+      <div class="cabeza-seccion">
+        <p class="eyebrow">Inversión</p>
+        <h2 class="titulo">Un precio claro desde el primer mensaje</h2>
+        <div class="acento"></div>
+      </div>
+      <div class="precio">
+        <div class="principal">
+          <p class="etiqueta">Pago único · recomendado</p>
+          <p class="monto">$2,290<small>MXN</small></p>
+          <p class="nota">Pagas tu curso completo al inscribirte y ahorras $210. Ya no hay más pagos.</p>
+          <div class="acciones">
+            <a class="btn btn-primario btn-grande" href="cursos/inscripcion.html">Apartar mi lugar</a>
+          </div>
+        </div>
+        <div class="alterno">
+          <p class="etiqueta">O en partes</p>
+          <h3>4 pagos de $625 MXN</h3>
+          <p>$2,500 en total. El primero aparta tu lugar y los otros tres se pagan cada 2 semanas a partir del inicio del curso. Te avisamos por correo antes de cada fecha.</p>
+        </div>
+        <p class="medios">Tarjeta o transferencia bancaria (SPEI) · Pago seguro con Stripe</p>
+      </div>
+    </div>
+  </section>
+
 </main>
 
-<!-- ===================== FOOTER ===================== -->
-<footer class="site-footer">
-  <div class="container">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <a class="brand" href="index.html" aria-label="Querify Analytics — inicio">
-          <img class="logo" src="assets/img/querify-logo-completo.png" width="164" height="49" alt="Querify Analytics Academy">
-        </a>
-        <p>Academia de análisis de datos. Cursos en vivo de Excel, SQL Server, Power BI y Python, de cero a experto.</p>
-        <!-- PENDIENTE (Fase 3): confirmar qué redes están activas realmente. -->
-        <div class="socials">
-          <a href="https://instagram.com/querify_analytics" target="_blank" rel="noopener" aria-label="Instagram">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c2.7 0 3 0 4.1.1 1 0 1.7.2 2.3.5.6.2 1.1.5 1.6 1s.8 1 1 1.6c.3.6.4 1.3.5 2.3.1 1.1.1 1.4.1 4.1s0 3-.1 4.1c0 1-.2 1.7-.5 2.3-.2.6-.5 1.1-1 1.6s-1 .8-1.6 1c-.6.3-1.3.4-2.3.5-1.1.1-1.4.1-4.1.1s-3 0-4.1-.1c-1 0-1.7-.2-2.3-.5-.6-.2-1.1-.5-1.6-1s-.8-1-1-1.6c-.3-.6-.4-1.3-.5-2.3C2 15 2 14.7 2 12s0-3 .1-4.1c0-1 .2-1.7.5-2.3.2-.6.5-1.1 1-1.6s1-.8 1.6-1c.6-.3 1.3-.4 2.3-.5C9 2 9.3 2 12 2zm0 5a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.4 5.6a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg>
-          </a>
-        </div>
-      </div>
+<!-- Franja de marca: cierre -->
+<section class="franja">
+  <div class="contenedor">
+    <div>
+      <p class="eyebrow">Próximos grupos</p>
+      <h2>Aparta tu lugar en el próximo grupo</h2>
+      <p>Máximo 10 personas por grupo, entre semana o sabatino.</p>
+    </div>
+    <div class="acciones">
+      <a class="btn btn-claro btn-grande" href="cursos/inscripcion.html">Apartar mi lugar</a>
+      <a class="btn btn-contorno-claro btn-grande" href="https://wa.me/528443472957?text=Hola%2C%20tengo%20una%20duda%20sobre%20los%20cursos" target="_blank" rel="noopener">Preguntar por WhatsApp</a>
+    </div>
+  </div>
+</section>
 
-      <div class="footer-col">
-        <h5>Cursos</h5>
-        <a href="cursos/excel.html">Excel</a>
-        <a href="cursos/sql-server.html">SQL Server</a>
-        <a href="cursos/power-bi.html">Power BI</a>
-        <a href="cursos/python.html">Python</a>
+<footer class="pie">
+  <div class="contenedor">
+    <div class="rejilla">
+      <div>
+        <a class="marca" href="index.html" aria-label="Querify Analytics Academy — inicio"><img src="assets/img/marca/logo-horizontal_color.svg" width="157" height="46" alt="Querify Analytics Academy"></a>
+        <p class="lema">Expertos en herramientas para el análisis de datos y la gestión industrial.</p>
       </div>
-
-      <div class="footer-col">
-        <h5>Contacto</h5>
-        <a href="https://instagram.com/querify_analytics" target="_blank" rel="noopener">@querify_analytics</a>
-        <a href="https://wa.me/528443472957" target="_blank" rel="noopener">WhatsApp: 844 347 2957</a>
-        <a href="cursos/inscripcion.html">Apartar mi lugar</a>
+      <div>
+        <h4>Cursos</h4>
+        <ul>
+          <li><a href="cursos/excel.html">Excel</a></li>
+          <li><a href="cursos/sql-server.html">SQL Server</a></li>
+          <li><a href="cursos/power-bi.html">Power BI</a></li>
+          <li><a href="cursos/python.html">Python</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="https://instagram.com/querify_analytics" target="_blank" rel="noopener">@querify_analytics</a></li>
+          <li><a href="https://wa.me/528443472957" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="cursos/inscripcion.html">Apartar mi lugar</a></li>
+        </ul>
       </div>
     </div>
-
-    <div class="footer-bottom">
-      <span class="mono">© <span data-year>2026</span> Querify Analytics</span>
-      <span class="mono">Hecho en México · análisis de datos</span>
+    <div class="base">
+      <span>© <span data-year>2026</span> Querify Analytics Academy</span>
+      <span>Clases en vivo por Microsoft Teams</span>
     </div>
   </div>
 </footer>
