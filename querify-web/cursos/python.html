@@ -3,147 +3,338 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Curso de Python — Querify Analytics</title>
-<meta name="description" content="Domina Python para programación y análisis de datos. Curso en vivo por Microsoft Teams, de cero a experto en 24 horas, con certificado con valor curricular.">
+<title>Curso de Python en vivo, de cero a experto — Querify Analytics Academy</title>
+<meta name="description" content="Domina Python para programación y análisis de datos. 24 horas de clase en vivo en 8 semanas, grupos de máximo 10 personas, tres proyectos integradores y certificado de competencias.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="icon" type="image/png" href="../assets/img/querify-logo.png">
-<link rel="stylesheet" href="../assets/css/styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="../assets/img/marca/isotipo_color.svg">
+<link rel="icon" type="image/png" href="../assets/img/marca/isotipo_color_600px.png">
+<link rel="stylesheet" href="../assets/css/marca.css">
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "4857261c966a4a6fae52a9c93bc4251f"}'></script><!-- End Cloudflare Web Analytics -->
 </head>
-<body>
-<header class="site-header">
-  <div class="container bar">
-    <a class="brand" href="../index.html" aria-label="Querify Analytics — inicio"><img class="logo" src="../assets/img/querify-logo-completo.png" width="164" height="49" alt="Querify Analytics Academy"></a>
+<body data-curso="python">
+
+<header class="cabecera">
+  <div class="contenedor">
+    <a class="marca" href="../index.html" aria-label="Querify Analytics Academy — inicio">
+      <img src="../assets/img/marca/logo-horizontal_color.svg" width="157" height="46" alt="Querify Analytics Academy">
+    </a>
     <nav class="nav" id="primary-nav" aria-label="Navegación principal">
-      <a href="../index.html#cursos" style="color:#fff">Cursos</a>
-      <a href="../index.html#metodo">Cómo funciona</a>
+      <a href="../index.html#cursos">Cursos</a>
+      <a href="#temario">Temario</a>
+      <a href="#precio">Precio</a>
+      <a class="btn btn-primario" href="inscripcion.html?curso=Python">Apartar mi lugar</a>
     </nav>
-    <div class="nav-cta">
-      <a class="btn btn-primary" href="inscripcion.html?curso=Python">Apartar mi lugar</a>
-      <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="primary-nav">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
-      </button>
-    </div>
+    <a class="btn btn-primario" href="inscripcion.html?curso=Python">Apartar mi lugar</a>
+    <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="primary-nav">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
   </div>
 </header>
 
 <main>
-  <section class="course-hero">
-    <div class="container ch-in">
-      <nav class="crumbs" aria-label="Ruta de navegación">
-        <a href="../index.html">Inicio</a> <span>/</span> <a href="../index.html#cursos">Cursos</a> <span>/</span> <span>Python</span>
-      </nav>
-      <span class="badge-live"><span class="pulse"></span>En vivo por Microsoft Teams</span>
-      <h1>Curso de Python</h1>
-      <p class="lede">Domina Python para programación y análisis de datos.</p>
-      <div class="quickfacts">
-        <div class="qf"><div class="k">Duración</div><div class="v">24 h <small>/ 8 sem</small></div></div>
-        <div class="qf"><div class="k">Modalidad</div><div class="v">100% <small>en vivo</small></div></div>
-        <div class="qf"><div class="k">Grupo</div><div class="v">10 <small>alumnos máx</small></div></div>
-        <div class="qf"><div class="k">Nivel</div><div class="v">Cero <small>a experto</small></div></div>
+
+  <!-- Portada del curso (modelo de la portada del temario) -->
+  <section class="portada portada-curso">
+    <img class="agua" src="../assets/img/marca/isotipo_color.svg" alt="" aria-hidden="true">
+    <div class="contenedor">
+      <nav class="migas" aria-label="Ruta de navegación"><a href="../index.html">Inicio</a><span>/</span><a href="../index.html#cursos">Cursos</a><span>/</span>Python</nav>
+      <p class="eyebrow">Programa completo · 3 niveles</p>
+      <p class="intro">Aprende</p>
+      <div class="herramienta">
+        <img class="logo-herramienta" src="../assets/img/python.svg" width="88" height="88" alt="Logo de Python">
+        <h1 class="palabra-herramienta">Python</h1>
+      </div>
+      <p class="subtitulo">De cero a experto</p>
+      <p class="lead">Domina Python para programación y análisis de datos.</p>
+      <div class="acciones" style="margin-top: 36px">
+        <a class="btn btn-primario btn-grande" href="inscripcion.html?curso=Python">Apartar mi lugar <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-secundario btn-grande" href="https://wa.me/528443472957?text=Hola%2C%20tengo%20una%20duda%20sobre%20el%20curso%20de%20Python" target="_blank" rel="noopener">Preguntar por WhatsApp</a>
+      </div>
+      <div class="datos">
+        <div class="dato"><b>24 horas</b><span>de clase en vivo</span></div>
+        <div class="dato"><b>8 semanas</b><span>de formación</span></div>
+        <div class="dato"><b>100% en vivo</b><span>por Microsoft Teams</span></div>
+        <div class="dato"><b>3 proyectos</b><span>integradores</span></div>
       </div>
     </div>
   </section>
 
-  <section class="course-body">
-    <div class="container course-cols">
-      <div>
-        <div class="temario-head">
-          <span class="eyebrow">Temario</span>
-          <h2>Tres niveles, de programación a análisis</h2>
-          <p>Cada nivel cierra con un proyecto integrador. Estos son los temas que dominarás a lo largo de las 8 semanas.</p>
-        </div>
-        <div class="level">
-        <div class="level-top">
-          <span class="lv"><small>NIVEL</small><b>1</b></span>
-          <div class="lh"><h3>Fundamentos de programación</h3><p>Comprende la lógica de programación y desarrolla programas con las estructuras fundamentales de Python.</p></div>
-        </div>
-        <div class="level-mods"><div class="mod"><div class="mt"><span class="mk">1.1</span>Introducción a Python</div><div class="tags"><span>VS Code</span><span>Jupyter</span><span>Sintaxis básica</span></div></div><div class="mod"><div class="mt"><span class="mk">1.2</span>Variables y tipos de datos</div><div class="tags"><span>Conversión</span><span>Entrada / salida</span><span>Formato de impresión</span></div></div><div class="mod"><div class="mt"><span class="mk">1.3</span>Operadores y expresiones</div><div class="tags"><span>Aritméticos</span><span>Relacionales</span><span>Lógicos</span><span>Pertenencia</span></div></div><div class="mod"><div class="mt"><span class="mk">1.4</span>Estructuras condicionales</div><div class="tags"><span>if / elif</span><span>Ternario</span><span>Validaciones</span></div></div><div class="mod"><div class="mt"><span class="mk">1.5</span>Ciclos e iteraciones</div><div class="tags"><span>while</span><span>for</span><span>range()</span><span>break / continue</span></div></div><div class="mod"><div class="mt"><span class="mk">1.6</span>Estructuras de datos</div><div class="tags"><span>Listas</span><span>Tuplas</span><span>Diccionarios</span><span>Conjuntos</span></div></div><div class="mod"><div class="mt"><span class="mk">1.7</span>Funciones y modularidad</div><div class="tags"><span>Parámetros</span><span>Scope</span><span>Lambda</span></div></div><div class="mod proj"><div class="mt"><span class="mk">P1</span>Proyecto Integrador I</div><div class="tags"><span>App de consola</span><span>CRUD de inventario</span><span>Reportes</span></div></div></div>
+  <!-- Ruta de aprendizaje -->
+  <section class="seccion" id="temario">
+    <div class="contenedor">
+      <p class="eyebrow">Ruta de aprendizaje</p>
+      <h2 class="titulo">Tres niveles, de cero a experto</h2>
+      <div class="acento"></div>
+      <div class="ruta-niveles">
+        <a href="#nivel-1"><span class="barra"></span><span class="nivel">NIVEL 1</span><span class="nombre">Fundamentos de programación</span><span class="desc">Variables, condicionales, ciclos y estructuras de datos</span></a>
+        <a href="#nivel-2"><span class="barra"></span><span class="nivel">NIVEL 2</span><span class="nombre">Manejo de datos</span><span class="desc">Archivos, POO, NumPy y Pandas</span></a>
+        <a href="#nivel-3"><span class="barra"></span><span class="nivel">NIVEL 3</span><span class="nombre">Automatización y visualización</span><span class="desc">Gráficas, Excel, APIs y reportes automáticos</span></a>
       </div>
-      <div class="level">
-        <div class="level-top">
-          <span class="lv"><small>NIVEL</small><b>2</b></span>
-          <div class="lh"><h3>Manejo de datos</h3><p>Trabaja con archivos, programación orientada a objetos y comienza el análisis con NumPy y Pandas.</p></div>
-        </div>
-        <div class="level-mods"><div class="mod"><div class="mt"><span class="mk">2.1</span>Manejo de archivos</div><div class="tags"><span>TXT</span><span>CSV</span><span>Rutas</span><span>Carpetas</span></div></div><div class="mod"><div class="mt"><span class="mk">2.2</span>Manejo de errores</div><div class="tags"><span>try / except</span><span>finally</span><span>raise</span><span>Debugging</span></div></div><div class="mod"><div class="mt"><span class="mk">2.3</span>Programación orientada a objetos</div><div class="tags"><span>Clases</span><span>Objetos</span><span>Constructores</span><span>Herencia</span></div></div><div class="mod"><div class="mt"><span class="mk">2.4</span>Librerías y entornos</div><div class="tags"><span>pip</span><span>Entornos virtuales</span><span>import / from</span></div></div><div class="mod"><div class="mt"><span class="mk">2.5</span>Introducción a NumPy</div><div class="tags"><span>Arrays</span><span>Indexación</span><span>Estadística básica</span></div></div><div class="mod"><div class="mt"><span class="mk">2.6</span>Introducción a Pandas</div><div class="tags"><span>Series</span><span>DataFrames</span><span>Importar / exportar</span></div></div><div class="mod"><div class="mt"><span class="mk">2.7</span>Limpieza y transformación</div><div class="tags"><span>Normalización</span><span>Consolidación</span><span>Datos externos</span></div></div><div class="mod proj"><div class="mt"><span class="mk">P2</span>Proyecto Integrador II</div><div class="tags"><span>Datos reales</span><span>Limpieza</span><span>KPIs</span><span>Reporte automatizado</span></div></div></div>
-      </div>
-      <div class="level">
-        <div class="level-top">
-          <span class="lv"><small>NIVEL</small><b>3</b></span>
-          <div class="lh"><h3>Análisis de datos</h3><p>Automatiza procesos reales, visualiza información y conecta distintas fuentes de datos.</p></div>
-        </div>
-        <div class="level-mods"><div class="mod"><div class="mt"><span class="mk">3.1</span>Manipulación avanzada</div><div class="tags"><span>Merge / Join</span><span>Pivot tables</span><span>Apply</span></div></div><div class="mod"><div class="mt"><span class="mk">3.2</span>Visualización de datos</div><div class="tags"><span>Matplotlib</span><span>Seaborn</span><span>Storytelling</span></div></div><div class="mod"><div class="mt"><span class="mk">3.3</span>Integración con Excel</div><div class="tags"><span>openpyxl</span><span>Varias hojas</span><span>Reportes automáticos</span></div></div><div class="mod"><div class="mt"><span class="mk">3.4</span>Automatización de procesos</div><div class="tags"><span>Scripts reutilizables</span><span>Procesamiento masivo</span></div></div><div class="mod"><div class="mt"><span class="mk">3.5</span>Consumo de APIs</div><div class="tags"><span>Solicitudes HTTP</span><span>JSON</span><span>Datos externos</span></div></div><div class="mod proj"><div class="mt"><span class="mk">P3</span>Proyecto Integrador III</div><div class="tags"><span>Flujo completo</span><span>Limpieza + API</span><span>Visualización</span><span>KPIs</span></div></div></div>
-      </div>
+    </div>
+  </section>
+
+  <section class="seccion nivel" id="nivel-1">
+    <div class="contenedor">
+      <div class="titulo-nivel">
+        <p class="eyebrow">Nivel 1</p>
+        <div class="linea"><span class="numero">01</span><h2>Fundamentos de programación</h2></div>
+        <div class="acento"></div>
       </div>
 
-      <aside class="side">
-        <div class="side-card side-price">
-          <span class="tag-ahorro">Pago único · ahorras $210</span>
-          <div class="amount">$2,290 <small>MXN</small></div>
-          <p class="apart">Pagas tu curso completo al inscribirte. También puedes pagarlo en <b>4 pagos de $625 MXN</b> cada 2 semanas ($2,500 en total).</p>
-          <ul class="side-list">
-            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>24 horas de capacitación en vivo</li>
-            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Material de apoyo y ejercicios</li>
-            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Proyectos integradores</li>
-            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Certificado con valor curricular</li>
-          </ul>
-          <a class="btn btn-primary btn-block" href="inscripcion.html?curso=Python">Apartar mi lugar</a>
-          <a class="btn btn-ghost btn-block" href="https://wa.me/528443472957?text=Hola%2C%20tengo%20una%20duda%20sobre%20el%20curso%20de%20Python" target="_blank" rel="noopener" style="margin-top:10px">¿Dudas? Escríbenos por WhatsApp</a>
+      <div class="nivel-intro">
+        <div class="objetivo">
+          <p class="etiqueta">Objetivo</p>
+          <p>Comprender la lógica de programación y dominar las estructuras fundamentales de Python —variables, operadores, condicionales, ciclos y estructuras de datos— para desarrollar programas que resuelvan problemas reales.</p>
         </div>
+        <div class="perfiles">
+          <div><p class="etiqueta">Perfil de ingreso</p><ul class="lista-marcas"><li>Conocimientos básicos de computación</li><li>Manejo básico de teclado y mouse</li><li>No requiere experiencia previa en programación</li></ul></div>
+          <div><p class="etiqueta">Perfil de egreso</p><ul class="lista-marcas"><li>Comprender la lógica de programación</li><li>Desarrollar programas con las estructuras fundamentales de Python</li></ul></div>
+        </div>
+      </div>
 
-        <div class="side-card">
-          <h5 style="font-family:var(--font-mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-2);margin:0 0 14px">Modalidades</h5>
-          <div class="modes">
-            <div class="mode">
-              <div class="mh"><b>Entre semana</b><span class="pill">1½ h/clase</span></div>
-              <p>Lunes y miércoles · 8:00 p.m.</p>
-            </div>
-            <div class="mode">
-              <div class="mh"><b>Sabatino</b><span class="pill">3 h/clase</span></div>
-              <p>Sábados · 9:00 a.m.</p>
-            </div>
+      <h3 class="titulo-bloque">Temario</h3>
+      <div class="modulos">
+          <div class="modulo">
+            <h4><span>01</span>Introducción a Python</h4>
+            <ul class="temas"><li>¿Qué es Python?</li><li>Instalación y entorno de desarrollo</li><li>VS Code y Jupyter Notebook</li><li>Primer programa</li><li>Sintaxis básica</li><li>Comentarios</li></ul>
           </div>
-        </div>
+          <div class="modulo">
+            <h4><span>02</span>Variables y tipos de datos</h4>
+            <ul class="temas"><li>Variables</li><li>Tipos de datos</li><li>Conversión de datos</li><li>Operadores de asignación</li><li>Entrada y salida de información</li><li>Formato de impresión</li></ul>
+          </div>
+          <div class="modulo">
+            <h4><span>03</span>Operadores y expresiones</h4>
+            <ul class="temas"><li>Operadores aritméticos</li><li>Operadores relacionales</li><li>Operadores lógicos</li><li>Operadores de pertenencia</li><li>Operadores de identidad</li><li>Expresiones</li></ul>
+          </div>
+          <div class="modulo">
+            <h4><span>04</span>Estructuras condicionales</h4>
+            <ul class="temas"><li>if</li><li>if-else</li><li>elif</li><li>Condiciones múltiples</li><li>Operador ternario</li><li>Validaciones</li></ul>
+          </div>
+          <div class="modulo">
+            <h4><span>05</span>Ciclos e iteraciones</h4>
+            <ul class="temas"><li>while</li><li>for</li><li>range()</li><li>break y continue</li><li>pass</li><li>Ciclos anidados</li></ul>
+          </div>
+          <div class="modulo">
+            <h4><span>06</span>Estructuras de datos</h4>
+            <ul class="temas"><li>Listas</li><li>Tuplas</li><li>Diccionarios</li><li>Conjuntos</li><li>Operaciones principales</li></ul>
+          </div>
+      </div>
 
-        <div class="cert">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M9 14l-1.5 7L12 18l4.5 3L15 14"/></svg>
-          <div><b>Certificado al finalizar</b><p>Con valor curricular, emitido por Querify Analytics. Requiere 80% de asistencia y la entrega de los 3 proyectos.</p></div>
+      <div class="proyecto">
+        <div class="cabeza"><h3>Proyecto integrador</h3><p class="etiqueta">PROYECTO 1 DE 3</p></div>
+        <ul class="entregables"><li>Aplicación de consola para inventario</li><li>Registrar productos</li><li>Buscar productos</li><li>Actualizar inventario</li><li>Eliminar registros</li><li>Mostrar reportes</li></ul>
+      </div>
+
+      <h3 class="titulo-bloque">Al terminar este nivel podrás</h3>
+      <div class="acento"></div>
+      <ul class="logros"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Comprender la lógica de programación y resolver problemas mediante algoritmos.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Desarrollar programas utilizando variables, estructuras de control y colecciones.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Crear aplicaciones básicas con código organizado y reutilizable.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Aplicar buenas prácticas de programación para desarrollar soluciones escalables.</span></li></ul>
+    </div>
+  </section>
+  <section class="seccion nivel" id="nivel-2">
+    <div class="contenedor">
+      <div class="titulo-nivel">
+        <p class="eyebrow">Nivel 2</p>
+        <div class="linea"><span class="numero">02</span><h2>Manejo de datos</h2></div>
+        <div class="acento"></div>
+      </div>
+
+      <div class="nivel-intro">
+        <div class="objetivo">
+          <p class="etiqueta">Objetivo</p>
+          <p>Aprender programación orientada a objetos, el manejo de archivos y de errores, y dar los primeros pasos en el análisis de datos con NumPy y Pandas.</p>
         </div>
-      </aside>
+        <div class="perfiles">
+          <div><p class="etiqueta">Perfil de ingreso</p><ul class="lista-marcas"><li>Dominio de variables, operadores y estructuras de control</li><li>Manejo de funciones y estructuras de datos en Python</li><li>Capacidad para desarrollar programas básicos</li></ul></div>
+          <div><p class="etiqueta">Perfil de egreso</p><ul class="lista-marcas"><li>Leer y escribir archivos en diferentes formatos</li><li>Implementar programación orientada a objetos y manejo de excepciones</li></ul></div>
+        </div>
+      </div>
+
+      <h3 class="titulo-bloque">Temario</h3>
+      <div class="modulos">
+          <div class="modulo">
+            <h4><span>01</span>Manejo de archivos</h4>
+            <ul class="temas"><li>Archivos TXT</li><li>Archivos CSV</li><li>Lectura de archivos</li><li>Escritura de archivos</li><li>Rutas</li><li>Manejo de carpetas</li></ul>
+          </div>
+          <div class="modulo">
+            <h4><span>02</span>Manejo de errores</h4>
+            <ul class="temas"><li>Excepciones</li><li>Bloques try y except</li><li>Bloques else y finally</li><li>Lanzar errores con raise</li><li>Depuración (debugging)</li></ul>
+          </div>
+          <div class="modulo">
+            <h4><span>03</span>Programación orientada a objetos</h4>
+            <ul class="temas"><li>Clases</li><li>Objetos</li><li>Métodos</li><li>Constructores</li><li>Encapsulamiento</li><li>Herencia básica</li></ul>
+          </div>
+          <div class="modulo">
+            <h4><span>04</span>Librerías y entornos</h4>
+            <ul class="temas"><li>Importación con import y from</li><li>Instalación con pip</li><li>Entornos virtuales</li><li>Principales librerías para análisis de datos</li></ul>
+          </div>
+          <div class="modulo">
+            <h4><span>05</span>Introducción a NumPy</h4>
+            <ul class="temas"><li>Arrays</li><li>Dimensiones</li><li>Indexación</li><li>Operaciones matemáticas</li><li>Estadística básica</li></ul>
+          </div>
+          <div class="modulo">
+            <h4><span>06</span>Introducción a Pandas</h4>
+            <ul class="temas"><li>Series</li><li>DataFrames</li><li>Importación de datos</li><li>Exportación de datos</li><li>Exploración de datos</li></ul>
+          </div>
+      </div>
+
+      <div class="proyecto">
+        <div class="cabeza"><h3>Proyecto integrador</h3><p class="etiqueta">PROYECTO 2 DE 3</p></div>
+        <ul class="entregables"><li>Trabajo con datos reales</li><li>Limpieza de datos</li><li>Análisis de datos</li><li>Cálculo de KPIs</li><li>Exportación de resultados</li><li>Reporte automatizado</li></ul>
+      </div>
+
+      <h3 class="titulo-bloque">Al terminar este nivel podrás</h3>
+      <div class="acento"></div>
+      <ul class="logros"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Leer, procesar y almacenar información utilizando archivos TXT y CSV.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Desarrollar aplicaciones orientadas a objetos con un manejo adecuado de errores.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Analizar, limpiar y transformar datos utilizando NumPy y Pandas.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Construir soluciones de procesamiento de datos con librerías profesionales de Python.</span></li></ul>
+    </div>
+  </section>
+  <section class="seccion nivel" id="nivel-3">
+    <div class="contenedor">
+      <div class="titulo-nivel">
+        <p class="eyebrow">Nivel 3</p>
+        <div class="linea"><span class="numero">03</span><h2>Automatización y visualización</h2></div>
+        <div class="acento"></div>
+      </div>
+
+      <div class="nivel-intro">
+        <div class="objetivo">
+          <p class="etiqueta">Objetivo</p>
+          <p>Aplicar Python para automatizar procesos reales, visualizar información y conectar diferentes fuentes de datos.</p>
+        </div>
+        <div class="perfiles">
+          <div><p class="etiqueta">Perfil de ingreso</p><ul class="lista-marcas"><li>Dominio de la programación estructurada y orientada a objetos</li><li>Manejo de NumPy y Pandas para análisis de datos</li></ul></div>
+          <div><p class="etiqueta">Perfil de egreso</p><ul class="lista-marcas"><li>Automatizar procesos y la generación de reportes con Python</li><li>Crear visualizaciones profesionales para el análisis de datos</li></ul></div>
+        </div>
+      </div>
+
+      <h3 class="titulo-bloque">Temario</h3>
+      <div class="modulos">
+          <div class="modulo">
+            <h4><span>01</span>Visualización de datos</h4>
+            <ul class="temas"><li>Matplotlib</li><li>Seaborn</li><li>Gráficas profesionales</li><li>Personalización</li><li>Storytelling con datos</li></ul>
+          </div>
+          <div class="modulo">
+            <h4><span>02</span>Integración con Excel</h4>
+            <ul class="temas"><li>Lectura de archivos de Excel</li><li>Escritura de archivos de Excel</li><li>Manejo de varias hojas</li><li>openpyxl</li><li>Reportes automáticos</li></ul>
+          </div>
+          <div class="modulo">
+            <h4><span>03</span>Automatización de procesos</h4>
+            <ul class="temas"><li>Automatización de archivos</li><li>Automatización de reportes</li><li>Procesamiento masivo</li><li>Automatización de tareas repetitivas</li><li>Scripts reutilizables</li></ul>
+          </div>
+          <div class="modulo">
+            <h4><span>04</span>Consumo de APIs y datos externos</h4>
+            <ul class="temas"><li>¿Qué es una API?</li><li>Solicitudes HTTP</li><li>JSON</li><li>Extracción de información</li><li>Integración de datos externos</li></ul>
+          </div>
+      </div>
+
+      <div class="proyecto">
+        <div class="cabeza"><h3>Proyecto integrador</h3><p class="etiqueta">PROYECTO 3 DE 3</p></div>
+        <ul class="entregables"><li>Lectura de múltiples archivos</li><li>Limpieza automática</li><li>Transformación de datos</li><li>Integración de información</li><li>Consumo de datos externos mediante API</li><li>Generación de indicadores (KPIs)</li></ul>
+      </div>
+
+      <h3 class="titulo-bloque">Al terminar este nivel podrás</h3>
+      <div class="acento"></div>
+      <ul class="logros"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Automatizar procesos repetitivos para optimizar tiempos de trabajo.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Crear reportes y visualizaciones profesionales con Matplotlib y Seaborn.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Integrar Python con Excel y consumir información desde APIs.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Desarrollar proyectos completos de análisis y automatización aplicados a entornos empresariales reales.</span></li></ul>
+    </div>
+  </section>
+
+  <!-- Horarios -->
+  <section class="seccion" id="horarios">
+    <div class="contenedor">
+      <p class="eyebrow">Horarios</p>
+      <h2 class="titulo">Elige entre semana o sabatino</h2>
+      <div class="acento"></div>
+      <p class="lead" style="margin-top: 22px">Las clases son en vivo por Microsoft Teams y cada una queda grabada para que la repases. La fecha de inicio la eliges al apartar tu lugar.</p>
+      <div class="modalidades">
+        <div class="modalidad"><p class="etiqueta">Entre semana</p><h3>Lunes y miércoles</h3><p>8:00 p.m. · 1½ horas por clase</p></div>
+        <div class="modalidad"><p class="etiqueta">Sabatino</p><h3>Sábados</h3><p>9:00 a.m. · 3 horas por clase</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certificación -->
+  <section class="seccion" id="certificacion">
+    <div class="contenedor">
+      <p class="eyebrow">Certificación</p>
+      <h2 class="titulo">Certificado de competencias</h2>
+      <div class="acento"></div>
+      <p class="lead" style="margin-top: 22px">La aprobación del curso De cero a experto en Python acredita al participante con un certificado de competencias con valor curricular, respaldado por Querify Analytics Academy.</p>
+      <div class="criterios">
+        <div class="criterio"><span class="palabra-herramienta">3 de 3</span><p>Entrega de los tres proyectos integradores</p></div>
+        <div class="criterio"><span class="palabra-herramienta">80%</span><p>Asistencia mínima a las sesiones</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Precio -->
+  <section class="seccion" id="precio">
+    <div class="contenedor">
+      <p class="eyebrow">Inversión</p>
+      <h2 class="titulo">Un precio claro desde el primer mensaje</h2>
+      <div class="acento"></div>
+      <div class="precio-curso">
+        <div>
+          <p class="etiqueta">Pago único · recomendado</p>
+          <p class="monto">$2,290<small>MXN</small></p>
+          <p>Pagas tu curso completo al inscribirte y ahorras $210. Ya no hay más pagos.</p>
+          <div class="acciones"><a class="btn btn-primario btn-grande" href="inscripcion.html?curso=Python">Apartar mi lugar</a></div>
+        </div>
+        <div>
+          <p class="etiqueta">O en partes</p>
+          <h3>4 pagos de $625 MXN</h3>
+          <p>$2,500 en total. El primero aparta tu lugar y los otros tres se pagan cada 2 semanas a partir del inicio del curso. Te avisamos por correo antes de cada fecha.</p>
+        </div>
+      </div>
+      <p class="medios-pago">Tarjeta o transferencia bancaria (SPEI) · Pago seguro con Stripe</p>
     </div>
   </section>
 
 </main>
 
-<footer class="site-footer">
-  <div class="container">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <a class="brand" href="../index.html" aria-label="Querify Analytics — inicio"><img class="logo" src="../assets/img/querify-logo-completo.png" width="164" height="49" alt="Querify Analytics Academy"></a>
-        <p>Academia de análisis de datos. Cursos en vivo de Excel, SQL Server, Power BI y Python, de cero a experto.</p>
-        <div class="socials">
-          <a href="https://instagram.com/querify_analytics" target="_blank" rel="noopener" aria-label="Instagram">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c2.7 0 3 0 4.1.1 1 0 1.7.2 2.3.5.6.2 1.1.5 1.6 1s.8 1 1 1.6c.3.6.4 1.3.5 2.3.1 1.1.1 1.4.1 4.1s0 3-.1 4.1c0 1-.2 1.7-.5 2.3-.2.6-.5 1.1-1 1.6s-1 .8-1.6 1c-.6.3-1.3.4-2.3.5-1.1.1-1.4.1-4.1.1s-3 0-4.1-.1c-1 0-1.7-.2-2.3-.5-.6-.2-1.1-.5-1.6-1s-.8-1-1-1.6c-.3-.6-.4-1.3-.5-2.3C2 15 2 14.7 2 12s0-3 .1-4.1c0-1 .2-1.7.5-2.3.2-.6.5-1.1 1-1.6s1-.8 1.6-1c.6-.3 1.3-.4 2.3-.5C9 2 9.3 2 12 2zm0 5a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.4 5.6a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg>
-          </a>
-        </div>
+<!-- Franja de marca (cierre del temario) -->
+<section class="franja">
+  <div class="contenedor">
+    <div>
+      <p class="eyebrow">Impulsa tu perfil profesional</p>
+      <h2>Convierte Python en tu herramienta más poderosa</h2>
+      <p>Este programa desarrolla habilidades técnicas altamente valoradas en administración, ingeniería, finanzas, logística y análisis de datos.</p>
+    </div>
+    <div class="acciones">
+      <a class="btn btn-claro btn-grande" href="inscripcion.html?curso=Python">Apartar mi lugar</a>
+      <a class="btn btn-contorno-claro btn-grande" href="https://wa.me/528443472957?text=Hola%2C%20tengo%20una%20duda%20sobre%20el%20curso%20de%20Python" target="_blank" rel="noopener">Preguntar por WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<footer class="pie">
+  <div class="contenedor">
+    <div class="rejilla">
+      <div>
+        <a class="marca" href="../index.html" aria-label="Querify Analytics Academy — inicio"><img src="../assets/img/marca/logo-horizontal_color.svg" width="157" height="46" alt="Querify Analytics Academy"></a>
+        <p class="lema">Expertos en herramientas para el análisis de datos y la gestión industrial.</p>
       </div>
-      <div class="footer-col">
-        <h5>Cursos</h5>
-        <a href="excel.html">Excel</a><a href="sql-server.html">SQL Server</a>
-        <a href="power-bi.html">Power BI</a><a href="python.html">Python</a>
+      <div>
+        <h4>Cursos</h4>
+        <ul>
+          <li><a href="excel.html">Excel</a></li>
+          <li><a href="sql-server.html">SQL Server</a></li>
+          <li><a href="power-bi.html">Power BI</a></li>
+          <li><a href="python.html">Python</a></li>
+        </ul>
       </div>
-      <div class="footer-col">
-        <h5>Contacto</h5>
-        <a href="https://instagram.com/querify_analytics" target="_blank" rel="noopener">@querify_analytics</a>
-        <a href="https://wa.me/528443472957" target="_blank" rel="noopener">WhatsApp: 844 347 2957</a>
-        <a href="inscripcion.html?curso=Python">Apartar mi lugar</a>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="https://instagram.com/querify_analytics" target="_blank" rel="noopener">@querify_analytics</a></li>
+          <li><a href="https://wa.me/528443472957" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="inscripcion.html">Apartar mi lugar</a></li>
+        </ul>
       </div>
     </div>
-    <div class="footer-bottom">
-      <span class="mono">© <span data-year>2026</span> Querify Analytics</span>
-      <span class="mono">Hecho en México · análisis de datos</span>
+    <div class="base">
+      <span>© <span data-year>2026</span> Querify Analytics Academy</span>
+      <span>Clases en vivo por Microsoft Teams</span>
     </div>
   </div>
 </footer>

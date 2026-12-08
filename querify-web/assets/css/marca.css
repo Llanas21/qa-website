@@ -209,6 +209,116 @@ b, strong { font-weight: 600; }
 .pie ul a:hover { color: var(--brand-900); }
 .pie .base { margin-top: 56px; padding-top: 22px; border-top: 1px solid var(--hairline); display: flex; justify-content: space-between; gap: 16px; font-size: 13px; font-weight: 500; color: var(--muted); }
 
+/* ================= Páginas de curso (modelo del temario) ================= */
+.migas { font-size: 13.5px; font-weight: 400; color: var(--muted); margin-bottom: 40px; }
+.migas a { color: var(--muted); }
+.migas a:hover { color: var(--brand-900); }
+.migas span { margin: 0 8px; }
+
+/* Portada del curso: «Aprende / HERRAMIENTA / DE CERO A EXPERTO» */
+.portada-curso .intro { margin-top: 30px; font-size: 38px; font-weight: 300; line-height: 1; color: var(--brand-900); }
+.portada-curso .herramienta { display: flex; align-items: center; gap: 22px; margin-top: 4px; }
+.portada-curso .herramienta .logo-herramienta { width: 88px; height: 88px; }
+.portada-curso .palabra-herramienta { font-size: 132px; letter-spacing: -4px; margin-left: -4px; }
+.portada-curso .subtitulo { margin-top: 10px; font-size: 26px; font-weight: 500; letter-spacing: 7px; text-transform: uppercase; color: var(--brand-900); }
+.portada-curso .lead { margin-top: 28px; }
+
+/* Ruta de aprendizaje: una columna por nivel, barra que sube de intensidad */
+.ruta-niveles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 36px; margin-top: 56px; }
+.ruta-niveles a { display: block; color: inherit; }
+.ruta-niveles .barra { display: block; height: 3px; border-radius: 2px; background: var(--brand-200); }
+.ruta-niveles a:nth-child(2) .barra { background: var(--brand-500); }
+.ruta-niveles a:nth-child(3) .barra { background: var(--brand-900); }
+.ruta-niveles .nivel { display: block; margin-top: 16px; font-size: 12px; font-weight: 600; letter-spacing: 2px; color: var(--curso); }
+.ruta-niveles .nombre { display: block; margin-top: 4px; font-size: 19px; font-weight: 600; color: var(--ink); line-height: 1.3; }
+.ruta-niveles .desc { display: block; margin-top: 6px; font-size: 15px; font-weight: 400; color: var(--muted); }
+.ruta-niveles a:hover .nombre { color: var(--brand-900); }
+
+/* Apertura de cada nivel: eyebrow + número en degradado + nombre */
+.titulo-nivel .linea { display: flex; align-items: baseline; gap: 22px; margin-top: 16px; }
+.titulo-nivel .numero { font-size: 72px; }
+.titulo-nivel h2 { font-size: 36px; letter-spacing: -0.5px; }
+
+/* Objetivo y perfiles */
+.nivel-intro { display: grid; grid-template-columns: 1.1fr 1fr; gap: 56px; margin-top: 44px; }
+.nivel-intro .objetivo p:not(.etiqueta) { margin-top: 12px; font-size: 17px; color: var(--ink-body); }
+.perfiles { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+.lista-marcas { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 6px; }
+.lista-marcas li { position: relative; padding-left: 18px; font-size: 15px; font-weight: 400; line-height: 1.55; color: var(--ink-body); }
+.lista-marcas li::before { content: ""; position: absolute; left: 0; top: .62em; width: 7px; height: 7px; border-radius: 50%; background: var(--curso); }
+
+/* Temario: módulos en cuadrícula, separados por líneas */
+.titulo-bloque { margin-top: 64px; font-size: 22px; color: var(--brand-900); }
+.modulos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 40px; row-gap: 34px; margin-top: 22px; }
+.modulo { padding-top: 16px; border-top: 1px solid var(--hairline); }
+.modulo h4 { display: flex; gap: 10px; align-items: baseline; font-size: 16.5px; color: var(--ink); line-height: 1.35; }
+.modulo h4 span { font-size: 14px; font-weight: 600; color: var(--curso); }
+.modulo ul { list-style: none; padding: 0; margin: 10px 0 0; display: grid; gap: 4px; }
+.modulo li { position: relative; padding-left: 16px; font-size: 14.5px; font-weight: 400; line-height: 1.55; color: var(--ink-soft); }
+.modulo li::before { content: ""; position: absolute; left: 0; top: .66em; width: 6px; height: 6px; border-radius: 50%; background: var(--curso); }
+
+/* Proyecto integrador: el bloque destacado de cada nivel (fondo suave del curso) */
+.proyecto { margin-top: 48px; background: var(--curso-tint); border-radius: var(--radius-m); padding: 30px 34px; }
+.proyecto .cabeza { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
+.proyecto h3 { font-size: 21px; color: var(--ink); }
+.proyecto .etiqueta { color: var(--curso); }
+.proyecto ul { list-style: none; padding: 0; margin: 18px 0 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px 32px; }
+.proyecto li { position: relative; padding-left: 18px; font-size: 15px; font-weight: 400; color: var(--ink-body); }
+.proyecto li::before { content: ""; position: absolute; left: 0; top: .62em; width: 7px; height: 7px; border-radius: 50%; background: var(--curso); }
+
+/* Lista de logros: palomitas de línea en el color del curso */
+.logros { list-style: none; padding: 0; margin: 22px 0 0; display: grid; grid-template-columns: 1fr 1fr; gap: 16px 48px; }
+.logros li { display: flex; gap: 14px; font-size: 16px; color: var(--ink-body); }
+.logros svg { width: 22px; height: 22px; flex: 0 0 auto; margin-top: 3px; fill: none; stroke: var(--curso); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+
+/* Horarios */
+.modalidades { display: grid; grid-template-columns: 1fr 1fr; margin-top: 48px; max-width: 880px; }
+.modalidad { padding: 0 40px; border-left: 1px solid var(--hairline); }
+.modalidad:first-child { padding-left: 0; border-left: 0; }
+.modalidad h3 { margin-top: 12px; font-size: 24px; }
+.modalidad p:not(.etiqueta) { margin-top: 6px; font-size: 16px; color: var(--ink-body); }
+
+/* Certificación: criterios como datos clave */
+.criterios { display: grid; grid-template-columns: repeat(2, minmax(0, 260px)); margin-top: 44px; }
+.criterio { padding: 0 36px; border-left: 1px solid var(--hairline); }
+.criterio:first-child { padding-left: 0; border-left: 0; }
+.criterio .palabra-herramienta { font-size: 56px; letter-spacing: -1.5px; }
+.criterio p { margin-top: 10px; font-size: 15.5px; font-weight: 400; color: var(--ink-body); }
+
+/* Precio sin fondo (el bloque con fondo de esta página es el proyecto) */
+.precio-curso { display: grid; grid-template-columns: 1fr 1fr; margin-top: 48px; max-width: 980px; }
+.precio-curso > div { padding: 0 48px; border-left: 1px solid var(--hairline); }
+.precio-curso > div:first-child { padding-left: 0; border-left: 0; }
+.precio-curso .monto { margin-top: 12px; font-size: 56px; font-weight: 700; letter-spacing: -1.5px; line-height: 1; color: var(--brand-900); }
+.precio-curso .monto small { font-size: 18px; font-weight: 500; letter-spacing: 0; color: var(--muted); margin-left: 6px; }
+.precio-curso h3 { margin-top: 12px; font-size: 28px; }
+.precio-curso p:not(.etiqueta) { margin-top: 12px; font-size: 15.5px; color: var(--ink-body); }
+.precio-curso .acciones { margin-top: 26px; }
+.medios-pago { margin-top: 40px; font-size: 14px; font-weight: 400; color: var(--muted); }
+
+@media (max-width: 900px) {
+  .portada-curso .palabra-herramienta { font-size: 84px; letter-spacing: -2px; }
+  .portada-curso .herramienta .logo-herramienta { width: 60px; height: 60px; }
+  .portada-curso .intro { font-size: 30px; }
+  .portada-curso .subtitulo { font-size: 18px; letter-spacing: 5px; }
+  .ruta-niveles, .nivel-intro { grid-template-columns: 1fr; gap: 32px; }
+  .modulos { grid-template-columns: 1fr 1fr; }
+  .proyecto ul { grid-template-columns: 1fr 1fr; }
+  .titulo-nivel .numero { font-size: 56px; }
+  .titulo-nivel h2 { font-size: 28px; }
+}
+@media (max-width: 620px) {
+  .portada-curso .palabra-herramienta { font-size: 58px; letter-spacing: -1.5px; }
+  .portada-curso .herramienta { gap: 14px; }
+  .portada-curso .herramienta .logo-herramienta { width: 44px; height: 44px; }
+  .perfiles, .modulos, .proyecto ul, .logros, .modalidades, .criterios, .precio-curso { grid-template-columns: 1fr; }
+  .modalidad, .criterio, .precio-curso > div { padding: 24px 0 0; border-left: 0; border-top: 1px solid var(--hairline); }
+  .modalidad:first-child, .criterio:first-child, .precio-curso > div:first-child { padding-top: 0; border-top: 0; }
+  .proyecto { padding: 24px 22px; }
+  .proyecto .cabeza { flex-direction: column; gap: 4px; }
+  .titulo-nivel .linea { gap: 14px; }
+}
+
 /* ---------------- Responsivo ---------------- */
 @media (max-width: 1080px) {
   .cursos { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 56px; }
